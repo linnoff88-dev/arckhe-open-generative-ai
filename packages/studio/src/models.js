@@ -448,7 +448,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A steampunk owl with mechanical wings, perched on a glowing gear, cinematic lighting."
+          "A steampunk owl with mechanical wings, perched on a glowing gear, cARCKHÉtic lighting."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -555,7 +555,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A sprawling futuristic city at dusk, illuminated with vibrant neon signs, layered skyscrapers, elevated highways with flying cars, warm atmospheric glow, ultra-detailed sci-fi architecture, cinematic composition — digital art, high contrast, 8K"
+          "A sprawling futuristic city at dusk, illuminated with vibrant neon signs, layered skyscrapers, elevated highways with flying cars, warm atmospheric glow, ultra-detailed sci-fi architecture, cARCKHÉtic composition — digital art, high contrast, 8K"
         ],
         "description": "The prompt to generate the image",
         "type": "string",
@@ -800,7 +800,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A retro 80s style poster with the words 'MUAPI APP' glowing in pink and blue neon lights, cyberpunk city skyline in the background, cinematic design, highly detailed."
+          "A retro 80s style poster with the words 'MUAPI APP' glowing in pink and blue neon lights, cyberpunk city skyline in the background, cARCKHÉtic design, highly detailed."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -867,7 +867,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A grand waterfall cascading down glowing crystal cliffs under a twilight sky, bioluminescent plants illuminating the scene, a lone explorer standing on a cliff edge with a futuristic lantern, cinematic ultra-realism."
+          "A grand waterfall cascading down glowing crystal cliffs under a twilight sky, bioluminescent plants illuminating the scene, a lone explorer standing on a cliff edge with a futuristic lantern, cARCKHÉtic ultra-realism."
         ],
         "description": "Text prompt describing the image, what you want the final edited image to look like.",
         "type": "string",
@@ -1075,7 +1075,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A vast ink-wash landscape where misty mountains rise into drifting clouds, rivers flowing like silver threads across valleys. In the distance, a solitary pavilion glows with warm lantern light, blending classical Chinese painting aesthetics with modern cinematic realism."
+          "A vast ink-wash landscape where misty mountains rise into drifting clouds, rivers flowing like silver threads across valleys. In the distance, a solitary pavilion glows with warm lantern light, blending classical Chinese painting aesthetics with modern cARCKHÉtic realism."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -1149,7 +1149,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "Reimagine the forest cabin as a mystical fantasy retreat at twilight, glowing lanterns hanging from the trees, magical fireflies in the air, cinematic atmosphere with enchanted vibes."
+          "Reimagine the forest cabin as a mystical fantasy retreat at twilight, glowing lanterns hanging from the trees, magical fireflies in the air, cARCKHÉtic atmosphere with enchanted vibes."
         ],
         "description": "Text prompt describing the image (max 1500 characters).",
         "type": "string",
@@ -1204,7 +1204,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "Close-up shot of a midnight blue sports car on wet asphalt, city lights reflected in its paint, shallow depth of field, cinematic realism."
+          "Close-up shot of a midnight blue sports car on wet asphalt, city lights reflected in its paint, shallow depth of field, cARCKHÉtic realism."
         ],
         "description": "Text prompt describing the image. The length of the prompt must be between 2 and 3000 characters.",
         "type": "string",
@@ -1323,7 +1323,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A majestic waterfall cascading from towering cliffs into a misty valley, with glowing bioluminescent plants along the riverbanks, a lone explorer standing on a rock, cinematic lighting and ultra-detailed scenery."
+          "A majestic waterfall cascading from towering cliffs into a misty valley, with glowing bioluminescent plants along the riverbanks, a lone explorer standing on a rock, cARCKHÉtic lighting and ultra-detailed scenery."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -1397,7 +1397,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A magical forest at twilight, giant bioluminescent mushrooms illuminating a misty path, a crystal-clear river winding through twisted trees, fireflies dancing, soft ambient glow, ancient stone ruins partially visible, cinematic fantasy lighting, high-detail textures on foliage and moss, ethereal atmosphere, volumetric lighting rays piercing through branches."
+          "A magical forest at twilight, giant bioluminescent mushrooms illuminating a misty path, a crystal-clear river winding through twisted trees, fireflies dancing, soft ambient glow, ancient stone ruins partially visible, cARCKHÉtic fantasy lighting, high-detail textures on foliage and moss, ethereal atmosphere, volumetric lighting rays piercing through branches."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -1432,7 +1432,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A towering medieval castle perched on a cliff, waterfalls cascading around it, sunrise casting golden light on the stone walls, mist rising from the valley below, flying dragons circling above, realistic clouds and sky reflections, cinematic wide-angle view, ultra-detailed textures on stone and water, epic fantasy atmosphere."
+          "A towering medieval castle perched on a cliff, waterfalls cascading around it, sunrise casting golden light on the stone walls, mist rising from the valley below, flying dragons circling above, realistic clouds and sky reflections, cARCKHÉtic wide-angle view, ultra-detailed textures on stone and water, epic fantasy atmosphere."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -1467,7 +1467,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "An astronaut stands in a strange, bioluminescent purple jungle on an alien planet. She slowly reaches out her hand as a graceful creature made of translucent energy curiously approaches, gently touching her glove's fingertip with its tendril. The reflection of the planet's two moons is visible on her helmet's visor. Sense of wonder, photorealistic, cinematic."
+          "An astronaut stands in a strange, bioluminescent purple jungle on an alien planet. She slowly reaches out her hand as a graceful creature made of translucent energy curiously approaches, gently touching her glove's fingertip with its tendril. The reflection of the planet's two moons is visible on her helmet's visor. Sense of wonder, photorealistic, cARCKHÉtic."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -1500,7 +1500,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A futuristic samurai standing under glowing neon lights in a rainy cyberpunk alley, reflections on wet pavement, dramatic rim lighting, highly detailed armor, cinematic atmosphere, ultra-realistic style."
+          "A futuristic samurai standing under glowing neon lights in a rainy cyberpunk alley, reflections on wet pavement, dramatic rim lighting, highly detailed armor, cARCKHÉtic atmosphere, ultra-realistic style."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -1580,7 +1580,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A towering arcology city at dusk built into a canyon, terraces lit with warm lanterns and bioluminescent gardens cascading down the rock face. Floating trams glide between terraces, mist curls from hidden waterfalls, and a faint green aurora shivers above the canyon rim. Deep orange sunset meets teal dusk, dramatic rim lighting, ultra-detailed architecture, cinematic wide-angle composition, 8k, hyperreal textures."
+          "A towering arcology city at dusk built into a canyon, terraces lit with warm lanterns and bioluminescent gardens cascading down the rock face. Floating trams glide between terraces, mist curls from hidden waterfalls, and a faint green aurora shivers above the canyon rim. Deep orange sunset meets teal dusk, dramatic rim lighting, ultra-detailed architecture, cARCKHÉtic wide-angle composition, 8k, hyperreal textures."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -1672,7 +1672,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A giant mechanical butterfly made of chrome wings and glowing blue energy veins, hovering above a mirror-smooth lake during twilight. Each wing reflects the sky while emitting soft neon trails. The lake surface ripples lightly from the energy pulses. Mist rolls across the water, and distant mountains fade into a deep violet horizon. Ultra-realistic lighting, cinematic composition, 8k render, high contrast, reflective metal textures."
+          "A giant mechanical butterfly made of chrome wings and glowing blue energy veins, hovering above a mirror-smooth lake during twilight. Each wing reflects the sky while emitting soft neon trails. The lake surface ripples lightly from the energy pulses. Mist rolls across the water, and distant mountains fade into a deep violet horizon. Ultra-realistic lighting, cARCKHÉtic composition, 8k render, high contrast, reflective metal textures."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -1709,7 +1709,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A monumental crystalline arch towering above an endless desert of shifting silver sand, glowing with internal prisms that refract rainbow beams across the dunes. Beneath the arch floats a slowly rotating orb of condensed starlight, casting long ethereal shadows. In the distance, colossal sand whales breach from metallic dunes, their bodies shimmering with mirrored scales. Overhead, a fractured moon illuminates the scene with cold blue radiance. Ultra-detailed fantasy–sci-fi fusion, cinematic wide-angle view, volumetric light rays, 8k clarity, high contrast, dreamlike atmosphere."
+          "A monumental crystalline arch towering above an endless desert of shifting silver sand, glowing with internal prisms that refract rainbow beams across the dunes. Beneath the arch floats a slowly rotating orb of condensed starlight, casting long ethereal shadows. In the distance, colossal sand whales breach from metallic dunes, their bodies shimmering with mirrored scales. Overhead, a fractured moon illuminates the scene with cold blue radiance. Ultra-detailed fantasy–sci-fi fusion, cARCKHÉtic wide-angle view, volumetric light rays, 8k clarity, high contrast, dreamlike atmosphere."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -1753,7 +1753,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A colossal throne forged from intertwining meteor-iron branches, floating above a storm-torn ocean. Each branch pulses with glowing red runes, casting fiery reflections across the churning waves below. Above the throne hovers a massive eclipsed sun, its corona exploding into swirling arcs of molten light. Lightning erupts from the clouds and climbs the metal branches like living serpents. A lone hooded figure stands at the edge of the water, cloak whipping in the wind, illuminated only by the molten eclipse. Ultra-cinematic composition, hyper-detailed textures, 8k resolution, dramatic contrast, dark epic fantasy atmosphere."
+          "A colossal throne forged from intertwining meteor-iron branches, floating above a storm-torn ocean. Each branch pulses with glowing red runes, casting fiery reflections across the churning waves below. Above the throne hovers a massive eclipsed sun, its corona exploding into swirling arcs of molten light. Lightning erupts from the clouds and climbs the metal branches like living serpents. A lone hooded figure stands at the edge of the water, cloak whipping in the wind, illuminated only by the molten eclipse. Ultra-cARCKHÉtic composition, hyper-detailed textures, 8k resolution, dramatic contrast, dark epic fantasy atmosphere."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -1797,7 +1797,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A colossal floating serpent made of shimmering stardust coils around a broken moon suspended in deep space. Each scale glows with shifting nebula colors, sending ripples of light across the void. Meteor fragments drift slowly around the creature, leaving trails of violet plasma. Beneath the serpent, a crystalline ring structure orbits the shattered moon, reflecting cosmic beams in intricate patterns. The background is a star field swirling into a spiral galaxy, with vibrant energy storms crackling along the horizon. Ultra-cinematic cosmic fantasy, high contrast, 8k detail, volumetric glow, deep space atmosphere."
+          "A colossal floating serpent made of shimmering stardust coils around a broken moon suspended in deep space. Each scale glows with shifting nebula colors, sending ripples of light across the void. Meteor fragments drift slowly around the creature, leaving trails of violet plasma. Beneath the serpent, a crystalline ring structure orbits the shattered moon, reflecting cosmic beams in intricate patterns. The background is a star field swirling into a spiral galaxy, with vibrant energy storms crackling along the horizon. Ultra-cARCKHÉtic cosmic fantasy, high contrast, 8k detail, volumetric glow, deep space atmosphere."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -1843,7 +1843,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A massive floating temple forged from translucent sapphire glass hovers above a storm-lit ocean. Crystalline towers refract lightning into rainbow shards that scatter across the waves below. Gigantic chains made of glowing runes suspend the temple in the air as swirling storm clouds coil around it. Beneath the structure, a vortex of shimmering water spirals upward, feeding energy into the floating palace. Distant thunder illuminates the scene with cold blue flashes, casting dramatic shadows across the ocean surface. Ultra-cinematic fantasy–sci-fi fusion, hyper-detailed textures, volumetric lighting, 8k clarity."
+          "A massive floating temple forged from translucent sapphire glass hovers above a storm-lit ocean. Crystalline towers refract lightning into rainbow shards that scatter across the waves below. Gigantic chains made of glowing runes suspend the temple in the air as swirling storm clouds coil around it. Beneath the structure, a vortex of shimmering water spirals upward, feeding energy into the floating palace. Distant thunder illuminates the scene with cold blue flashes, casting dramatic shadows across the ocean surface. Ultra-cARCKHÉtic fantasy–sci-fi fusion, hyper-detailed textures, volumetric lighting, 8k clarity."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -1888,7 +1888,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A colossal hourglass floating in a silent cosmic void, its upper chamber filled with swirling golden sand that transforms into glowing constellations as it falls. The lower chamber contains a miniature ocean suspended in zero gravity, with waves frozen mid-motion and bioluminescent creatures glowing beneath the surface. Cracks in the glass emit thin beams of white light that bend and refract through drifting stardust. In the background, fragmented planets orbit slowly, partially illuminated by a distant supernova. Ultra-cinematic surreal concept, dramatic contrast between warm gold and deep blue, hyper-detailed textures, volumetric light rays, 8k clarity, dreamlike atmosphere."
+          "A colossal hourglass floating in a silent cosmic void, its upper chamber filled with swirling golden sand that transforms into glowing constellations as it falls. The lower chamber contains a miniature ocean suspended in zero gravity, with waves frozen mid-motion and bioluminescent creatures glowing beneath the surface. Cracks in the glass emit thin beams of white light that bend and refract through drifting stardust. In the background, fragmented planets orbit slowly, partially illuminated by a distant supernova. Ultra-cARCKHÉtic surreal concept, dramatic contrast between warm gold and deep blue, hyper-detailed textures, volumetric light rays, 8k clarity, dreamlike atmosphere."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -1931,7 +1931,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A photorealistic product photo of a luxury watch resting on a slab of black marble, dramatic cinematic lighting with a soft rim glow, ultra-detailed metallic textures, shallow depth of field, studio quality."
+          "A photorealistic product photo of a luxury watch resting on a slab of black marble, dramatic cARCKHÉtic lighting with a soft rim glow, ultra-detailed metallic textures, shallow depth of field, studio quality."
         ],
         "description": "Text prompt describing the image. Up to 20,000 characters supported.",
         "type": "string",
@@ -1975,7 +1975,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A colossal floating bridge forged from glowing white stone spans a vast abyss filled with swirling clouds of light. Along the bridge, towering statues carved from ancient marble stand in silent formation, their eyes emitting faint golden beams that illuminate engraved runes beneath their feet. Below the bridge, fragments of ruined cities drift slowly through the mist, catching reflections from the glowing stone above. Overhead, a twilight sky fades from deep blue to soft amber, with distant stars beginning to appear. Cinematic fantasy environment, high contrast lighting, volumetric fog, ultra-detailed textures, epic scale."
+          "A colossal floating bridge forged from glowing white stone spans a vast abyss filled with swirling clouds of light. Along the bridge, towering statues carved from ancient marble stand in silent formation, their eyes emitting faint golden beams that illuminate engraved runes beneath their feet. Below the bridge, fragments of ruined cities drift slowly through the mist, catching reflections from the glowing stone above. Overhead, a twilight sky fades from deep blue to soft amber, with distant stars beginning to appear. CARCKHÉtic fantasy environment, high contrast lighting, volumetric fog, ultra-detailed textures, epic scale."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -2012,7 +2012,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A colossal biomechanical whale swimming slowly through a vast sky made of soft clouds and fractured light. Its translucent body reveals glowing internal organs shaped like rotating gears and flowing energy veins. Below it, a sprawling patchwork of farmland and rivers curves with the planet’s surface, catching reflections from the whale’s luminous glow. Long fabric banners trail from the whale’s fins, fluttering gently in the wind like ceremonial streamers. The camera angle is wide and aerial, emphasizing scale and serenity. Soft sunrise colors, cinematic depth, ultra-detailed surreal sci-fi atmosphere."
+          "A colossal biomechanical whale swimming slowly through a vast sky made of soft clouds and fractured light. Its translucent body reveals glowing internal organs shaped like rotating gears and flowing energy veins. Below it, a sprawling patchwork of farmland and rivers curves with the planet’s surface, catching reflections from the whale’s luminous glow. Long fabric banners trail from the whale’s fins, fluttering gently in the wind like ceremonial streamers. The camera angle is wide and aerial, emphasizing scale and serenity. Soft sunrise colors, cARCKHÉtic depth, ultra-detailed surreal sci-fi atmosphere."
         ],
         "description": "Text prompt describing the image, what you want the final edited image to look like.",
         "type": "string",
@@ -2115,7 +2115,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A cozy late-night diner interior with warm yellow lighting, rain tapping against large glass windows, and a lone barista cleaning the counter. A slice of pie sits under a glass dome, steam rises from a fresh cup of coffee, and neon signs outside softly glow and reflect across the wet street. Cinematic realism, shallow depth of field, calm mood, high detail, modern photography style."
+          "A cozy late-night diner interior with warm yellow lighting, rain tapping against large glass windows, and a lone barista cleaning the counter. A slice of pie sits under a glass dome, steam rises from a fresh cup of coffee, and neon signs outside softly glow and reflect across the wet street. CARCKHÉtic realism, shallow depth of field, calm mood, high detail, modern photography style."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -2247,7 +2247,7 @@ export const t2iModels = [
         "name": "prompt",
         "description": "Text prompt describing the image to generate.",
         "examples": [
-          "A futuristic city with soaring crystalline towers, suspended gardens, and neon-lit skyways under a twin-moon sky, captured in a cinematic, high-detail digital art style."
+          "A futuristic city with soaring crystalline towers, suspended gardens, and neon-lit skyways under a twin-moon sky, captured in a cARCKHÉtic, high-detail digital art style."
         ]
       },
       "aspect_ratio": {
@@ -2340,7 +2340,7 @@ export const t2iModels = [
         "name": "prompt",
         "description": "Text prompt describing the image to generate",
         "examples": [
-          "A bright open sky at early morning with soft white clouds and clean sunlight. In the middle of the sky, giant physical letters made from translucent glass float in the air, casting realistic shadows and reflections through the clouds. The letters are thick, dimensional, and clearly readable, like real objects suspended in space. The camera is slightly low-angle, making the text feel present and important.\n\nThe floating glass letters spell clearly and prominently:\n\nSeedream 5.0 Lite\n\nUltra-clean, cinematic lighting, realistic reflections, sharp focus, premium 3D render, highly readable typography, modern tech poster aesthetic."
+          "A bright open sky at early morning with soft white clouds and clean sunlight. In the middle of the sky, giant physical letters made from translucent glass float in the air, casting realistic shadows and reflections through the clouds. The letters are thick, dimensional, and clearly readable, like real objects suspended in space. The camera is slightly low-angle, making the text feel present and important.\n\nThe floating glass letters spell clearly and prominently:\n\nSeedream 5.0 Lite\n\nUltra-clean, cARCKHÉtic lighting, realistic reflections, sharp focus, premium 3D render, highly readable typography, modern tech poster aesthetic."
         ]
       },
       "aspect_ratio": {
@@ -2458,7 +2458,7 @@ export const t2iModels = [
         "type": "string",
         "name": "prompt",
         "examples": [
-          "An ancient library where bookshelves slowly transform into giant trees, glowing books hanging like fruits, magical forest atmosphere, warm cinematic light"
+          "An ancient library where bookshelves slowly transform into giant trees, glowing books hanging like fruits, magical forest atmosphere, warm cARCKHÉtic light"
         ]
       },
       "aspect_ratio": {
@@ -2492,7 +2492,7 @@ export const t2iModels = [
         "type": "string",
         "name": "prompt",
         "examples": [
-          "A massive transparent whale floating through the sky above a city, inside its body a fully lit miniature city with skyscrapers and highways, surreal cinematic lighting, ultra detailed"
+          "A massive transparent whale floating through the sky above a city, inside its body a fully lit miniature city with skyscrapers and highways, surreal cARCKHÉtic lighting, ultra detailed"
         ]
       },
       "aspect_ratio": {
@@ -2633,7 +2633,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A busy street market floating high in the sky on giant platforms, vendors selling food while clouds pass through the stalls, dynamic lighting, cinematic wide shot."
+          "A busy street market floating high in the sky on giant platforms, vendors selling food while clouds pass through the stalls, dynamic lighting, cARCKHÉtic wide shot."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -2676,7 +2676,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A forgotten royal bathhouse hidden deep inside sandstone cliffs during monsoon rain, warm candlelight reflecting across flooded marble floors, silk curtains moving gently with humid wind, subtle human presence, atmospheric depth, breathtaking architectural detail, timeless cinematic realism, premium editorial composition"
+          "A forgotten royal bathhouse hidden deep inside sandstone cliffs during monsoon rain, warm candlelight reflecting across flooded marble floors, silk curtains moving gently with humid wind, subtle human presence, atmospheric depth, breathtaking architectural detail, timeless cARCKHÉtic realism, premium editorial composition"
         ],
         "description": "Text description of the image to generate.",
         "type": "string",
@@ -2766,7 +2766,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A celestial cartographer mapping moving constellations inside a circular observatory suspended above waterfalls, rotating brass instruments casting shifting shadows, star reflections flowing across polished stone floors, elegant cinematic framing, highly detailed textures, dreamlike realism, sophisticated visual storytelling."
+          "A celestial cartographer mapping moving constellations inside a circular observatory suspended above waterfalls, rotating brass instruments casting shifting shadows, star reflections flowing across polished stone floors, elegant cARCKHÉtic framing, highly detailed textures, dreamlike realism, sophisticated visual storytelling."
         ],
         "description": "Text description of the image to generate.",
         "type": "string",
@@ -2856,7 +2856,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "An enormous traveling greenhouse drifting across frozen northern seas on mechanical legs, glass walls glowing warmly during a snowstorm, botanists tending rare luminous plants inside, cinematic atmosphere, intricate environmental storytelling, layered reflections on ice, emotionally rich composition, ultra-detailed realism, luxury cinematic aesthetic."
+          "An enormous traveling greenhouse drifting across frozen northern seas on mechanical legs, glass walls glowing warmly during a snowstorm, botanists tending rare luminous plants inside, cARCKHÉtic atmosphere, intricate environmental storytelling, layered reflections on ice, emotionally rich composition, ultra-detailed realism, luxury cARCKHÉtic aesthetic."
         ],
         "description": "Text description of the image to generate.",
         "type": "string",
@@ -2946,7 +2946,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A futuristic samurai standing under glowing neon lights in a rainy cyberpunk alley, reflections on wet pavement, dramatic rim lighting, highly detailed armor, cinematic atmosphere, ultra-realistic style."
+          "A futuristic samurai standing under glowing neon lights in a rainy cyberpunk alley, reflections on wet pavement, dramatic rim lighting, highly detailed armor, cARCKHÉtic atmosphere, ultra-realistic style."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -3047,7 +3047,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A regal fantasy queen on a crystal throne, ornate crown, ethereal lighting, cinematic detail."
+          "A regal fantasy queen on a crystal throne, ornate crown, ethereal lighting, cARCKHÉtic detail."
         ],
         "description": "Text prompt describing the image.",
         "type": "string",
@@ -3116,7 +3116,7 @@ export const t2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "Two rival street magicians performing impossible tricks inside a moving subway train during heavy rain, passengers frozen in shock as playing cards transform into living birds mid-air, reflections streaking across wet windows, chaotic cinematic energy, realistic motion blur, expressive human reactions, ultra detailed modern fashion, dramatic handheld camera feel, premium cinematic realism"
+          "Two rival street magicians performing impossible tricks inside a moving subway train during heavy rain, passengers frozen in shock as playing cards transform into living birds mid-air, reflections streaking across wet windows, chaotic cARCKHÉtic energy, realistic motion blur, expressive human reactions, ultra detailed modern fashion, dramatic handheld camera feel, premium cARCKHÉtic realism"
         ],
         "description": "Text prompt describing the image to generate. Maximum 2,000 characters.",
         "type": "string",
@@ -3177,7 +3177,7 @@ export const t2iModels = [
         "name": "prompt",
         "description": "Text prompt describing the desired image content.",
         "examples": [
-          "A giant upside-down umbrella floating over an entire city, collecting rainwater into glowing rivers that flow upward into the sky, surreal cinematic realism, moody weather."
+          "A giant upside-down umbrella floating over an entire city, collecting rainwater into glowing rivers that flow upward into the sky, surreal cARCKHÉtic realism, moody weather."
         ]
       },
       "aspect_ratio": {
@@ -3214,7 +3214,7 @@ export const t2iModels = [
         "name": "prompt",
         "description": "Text prompt describing the image to generate",
         "examples": [
-          "A cinematic portrait of a lighthouse keeper at dusk, dramatic rim lighting, hyper-detailed textures, 4K resolution."
+          "A cARCKHÉtic portrait of a lighthouse keeper at dusk, dramatic rim lighting, hyper-detailed textures, 4K resolution."
         ]
       },
       "aspect_ratio": {
@@ -5502,7 +5502,7 @@ export const t2vModels = [
         "name": "prompt",
         "description": "Text description of the video to generate.",
         "examples": [
-          "A cinematic shot of a futuristic city at night with neon lights reflecting on wet streets."
+          "A cARCKHÉtic shot of a futuristic city at night with neon lights reflecting on wet streets."
         ]
       },
       "aspect_ratio": {
@@ -5674,7 +5674,7 @@ export const t2vModels = [
         "name": "prompt",
         "description": "Text description",
         "examples": [
-          "A cinematic video..."
+          "A cARCKHÉtic video..."
         ]
       },
       "audio_url": {
@@ -5793,7 +5793,7 @@ export const t2vModels = [
         "name": "prompt",
         "description": "Text description of the video to generate. Use @character:<id> to anchor the video to a Seedance 2 character — automatically switches to image-to-video mode.",
         "examples": [
-          "A cinematic shot of a futuristic city at night with neon lights reflecting on wet streets."
+          "A cARCKHÉtic shot of a futuristic city at night with neon lights reflecting on wet streets."
         ]
       },
       "aspect_ratio": {
@@ -5836,7 +5836,7 @@ export const t2vModels = [
         "name": "prompt",
         "description": "Text description of the video to generate. Use @character:<id> to anchor the video to a Seedance 2 character — automatically switches to image-to-video mode.",
         "examples": [
-          "A cinematic shot of a futuristic city at night with neon lights reflecting on wet streets."
+          "A cARCKHÉtic shot of a futuristic city at night with neon lights reflecting on wet streets."
         ]
       },
       "aspect_ratio": {
@@ -5879,7 +5879,7 @@ export const t2vModels = [
         "name": "prompt",
         "description": "Text description of the video to generate. Use @character:<id> to anchor the video to a Seedance 2 character — automatically switches to image-to-video mode. Use @omni-character:<char_id> for a trained Kinovi character.",
         "examples": [
-          "A cinematic shot of a futuristic city at night with neon lights reflecting on wet streets."
+          "A cARCKHÉtic shot of a futuristic city at night with neon lights reflecting on wet streets."
         ]
       },
       "aspect_ratio": {
@@ -5929,7 +5929,7 @@ export const t2vModels = [
         "name": "prompt",
         "description": "Text description of the video to generate. Use @character:<id> to anchor the video to a Seedance 2 character — automatically switches to image-to-video mode. Use @omni-character:<char_id> for a trained Kinovi character.",
         "examples": [
-          "A cinematic shot of a futuristic city at night with neon lights reflecting on wet streets."
+          "A cARCKHÉtic shot of a futuristic city at night with neon lights reflecting on wet streets."
         ]
       },
       "aspect_ratio": {
@@ -6063,7 +6063,7 @@ export const t2vModels = [
         "name": "prompt",
         "description": "Text description of the desired video content.",
         "examples": [
-          "A cinematic aerial shot of a city at dusk, golden hour lighting, slow dolly forward."
+          "A cARCKHÉtic aerial shot of a city at dusk, golden hour lighting, slow dolly forward."
         ]
       },
       "aspect_ratio": {
@@ -6103,7 +6103,7 @@ export const t2vModels = [
         "name": "prompt",
         "description": "Text description of the video to generate.",
         "examples": [
-          "A cinematic shot of a futuristic city at night with neon lights reflecting on wet streets."
+          "A cARCKHÉtic shot of a futuristic city at night with neon lights reflecting on wet streets."
         ]
       },
       "aspect_ratio": {
@@ -6146,7 +6146,7 @@ export const t2vModels = [
         "name": "prompt",
         "description": "Text description of the video to generate.",
         "examples": [
-          "A cinematic shot of a futuristic city at night with neon lights reflecting on wet streets."
+          "A cARCKHÉtic shot of a futuristic city at night with neon lights reflecting on wet streets."
         ]
       },
       "aspect_ratio": {
@@ -6294,7 +6294,7 @@ export const t2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A tiny astronaut standing on a kitchen countertop beside giant cooking equipment, dramatic cinematic scale contrast"
+          "A tiny astronaut standing on a kitchen countertop beside giant cooking equipment, dramatic cARCKHÉtic scale contrast"
         ],
         "description": "Text prompt describing the video.",
         "type": "string",
@@ -7033,7 +7033,7 @@ export const t2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A colossal floating city drifts above luminous clouds at dusk, golden energy streams flowing between its towers, cinematic wide shot with subtle camera push, epic atmospheric lighting."
+          "A colossal floating city drifts above luminous clouds at dusk, golden energy streams flowing between its towers, cARCKHÉtic wide shot with subtle camera push, epic atmospheric lighting."
         ],
         "description": "Text prompt describing the video scene and motion.",
         "type": "string",
@@ -7102,7 +7102,7 @@ export const t2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A photorealistic aerial view of a vast ancient temple complex at golden hour, rivers of molten light streaming between colossal stone pillars, slow majestic crane shot ascending to reveal surrounding jungle, 4K cinematic depth and color grading."
+          "A photorealistic aerial view of a vast ancient temple complex at golden hour, rivers of molten light streaming between colossal stone pillars, slow majestic crane shot ascending to reveal surrounding jungle, 4K cARCKHÉtic depth and color grading."
         ],
         "description": "Text prompt describing the video scene and motion.",
         "type": "string",
@@ -7174,7 +7174,7 @@ export const t2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A cinematic tracking shot through a city park after rain, soft cloudy light, wet pavement reflections, smooth camera movement."
+          "A cARCKHÉtic tracking shot through a city park after rain, soft cloudy light, wet pavement reflections, smooth camera movement."
         ],
         "description": "Text prompt describing the video scene and motion.",
         "type": "string",
@@ -7494,7 +7494,7 @@ export const t2vModels = [
         "name": "prompt",
         "description": "Text description of the video to generate.",
         "examples": [
-          "A cinematic shot of a futuristic city at night with neon lights reflecting on wet streets."
+          "A cARCKHÉtic shot of a futuristic city at night with neon lights reflecting on wet streets."
         ]
       },
       "aspect_ratio": {
@@ -7533,7 +7533,7 @@ export const t2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A high-contrast, adrenaline-fueled chase through a rain-soaked neon megacity at night, sparks and shattering glass in slow motion, aggressive handheld camera energy, exaggerated color grading, 4K cinematic quality."
+          "A high-contrast, adrenaline-fueled chase through a rain-soaked neon megacity at night, sparks and shattering glass in slow motion, aggressive handheld camera energy, exaggerated color grading, 4K cARCKHÉtic quality."
         ],
         "description": "Text prompt describing the video scene and motion. Spicy mode favors bolder, higher-contrast, more expressive results.",
         "type": "string",
@@ -7607,7 +7607,7 @@ export const t2vModels = [
         "name": "prompt",
         "description": "Text description of the video to generate. Use @character:<id> to anchor the video to a Seedance 2 character — automatically switches to image-to-video mode. Use @omni-character:<char_id> for a trained Kinovi character.",
         "examples": [
-          "A cinematic shot of a futuristic city at night with neon lights reflecting on wet streets."
+          "A cARCKHÉtic shot of a futuristic city at night with neon lights reflecting on wet streets."
         ]
       },
       "aspect_ratio": {
@@ -7657,7 +7657,7 @@ export const t2vModels = [
         "name": "prompt",
         "description": "Text description of the video to generate. Use @character:<id> to anchor the video to a Seedance 2 character — automatically switches to image-to-video mode. Use @omni-character:<char_id> for a trained Kinovi character.",
         "examples": [
-          "A cinematic shot of a futuristic city at night with neon lights reflecting on wet streets."
+          "A cARCKHÉtic shot of a futuristic city at night with neon lights reflecting on wet streets."
         ]
       },
       "aspect_ratio": {
@@ -8388,7 +8388,7 @@ export const i2iModels = [
         "name": "prompt",
         "description": "The prompt to generate the image",
         "examples": [
-          "A futuristic city built on waterfalls, glowing towers in the mist, colorful sky at dusk, cinematic lighting, hyper-detailed architecture."
+          "A futuristic city built on waterfalls, glowing towers in the mist, colorful sky at dusk, cARCKHÉtic lighting, hyper-detailed architecture."
         ]
       },
       "speed": {
@@ -8471,7 +8471,7 @@ export const i2iModels = [
         "name": "prompt",
         "description": "The prompt to generate the image",
         "examples": [
-          "A futuristic samurai girl exploring an ancient overgrown temple in a neon-lit jungle, glowing plants surrounding her, mist in the air, cinematic composition."
+          "A futuristic samurai girl exploring an ancient overgrown temple in a neon-lit jungle, glowing plants surrounding her, mist in the air, cARCKHÉtic composition."
         ]
       },
       "speed": {
@@ -9059,7 +9059,7 @@ export const i2iModels = [
         "name": "prompt",
         "description": "Text prompt describing the image (max 1500 characters).",
         "examples": [
-          "Reimagine the forest cabin as a mystical fantasy retreat at twilight, glowing lanterns hanging from the trees, magical fireflies in the air, cinematic atmosphere with enchanted vibes."
+          "Reimagine the forest cabin as a mystical fantasy retreat at twilight, glowing lanterns hanging from the trees, magical fireflies in the air, cARCKHÉtic atmosphere with enchanted vibes."
         ]
       },
       "aspect_ratio": {
@@ -9192,7 +9192,7 @@ export const i2iModels = [
         "name": "prompt",
         "description": "Text prompt describing the image.",
         "examples": [
-          "A photorealistic fantasy portrait, transforming the woman in the image into an elegant high elf. Give her long, gracefully pointed ears that peek through her hair. Her skin has a subtle, ethereal glow. Replace her white blazer and necklaces with ornate, flowing elven robes made of shimmering silver fabric and intricate leaf patterns. The background is a mystical, twilight forest with glowing magical flora. **CRITICAL:** Maintain her exact original pose, serene smiling expression, and facial structure. Cinematic lighting, masterpiece, hyper-detailed."
+          "A photorealistic fantasy portrait, transforming the woman in the image into an elegant high elf. Give her long, gracefully pointed ears that peek through her hair. Her skin has a subtle, ethereal glow. Replace her white blazer and necklaces with ornate, flowing elven robes made of shimmering silver fabric and intricate leaf patterns. The background is a mystical, twilight forest with glowing magical flora. **CRITICAL:** Maintain her exact original pose, serene smiling expression, and facial structure. CARCKHÉtic lighting, masterpiece, hyper-detailed."
         ]
       }
     },
@@ -9597,7 +9597,7 @@ export const i2iModels = [
         "name": "prompt",
         "description": "Text prompt describing the image.",
         "examples": [
-          "Create a new scene where the masked wanderer stands inside an ancient stone observatory illuminated by rotating celestial beams; preserve the character’s clothing style and silhouette while adding glowing runes carved into the walls, mist swirling across the floor, and a dramatic cosmic light shaft from above; cinematic composition, high detail."
+          "Create a new scene where the masked wanderer stands inside an ancient stone observatory illuminated by rotating celestial beams; preserve the character’s clothing style and silhouette while adding glowing runes carved into the walls, mist swirling across the floor, and a dramatic cosmic light shaft from above; cARCKHÉtic composition, high detail."
         ]
       },
       "aspect_ratio": {
@@ -9761,7 +9761,7 @@ export const i2iModels = [
         "name": "prompt",
         "description": "Text prompt describing the image, what you want the final edited image to look like.",
         "examples": [
-          "A colossal biomechanical whale swimming slowly through a vast sky made of soft clouds and fractured light. Its translucent body reveals glowing internal organs shaped like rotating gears and flowing energy veins. Below it, a sprawling patchwork of farmland and rivers curves with the planet’s surface, catching reflections from the whale’s luminous glow. Long fabric banners trail from the whale’s fins, fluttering gently in the wind like ceremonial streamers. The camera angle is wide and aerial, emphasizing scale and serenity. Soft sunrise colors, cinematic depth, ultra-detailed surreal sci-fi atmosphere."
+          "A colossal biomechanical whale swimming slowly through a vast sky made of soft clouds and fractured light. Its translucent body reveals glowing internal organs shaped like rotating gears and flowing energy veins. Below it, a sprawling patchwork of farmland and rivers curves with the planet’s surface, catching reflections from the whale’s luminous glow. Long fabric banners trail from the whale’s fins, fluttering gently in the wind like ceremonial streamers. The camera angle is wide and aerial, emphasizing scale and serenity. Soft sunrise colors, cARCKHÉtic depth, ultra-detailed surreal sci-fi atmosphere."
         ]
       },
       "width": {
@@ -9803,7 +9803,7 @@ export const i2iModels = [
         "name": "prompt",
         "description": "Text prompt describing the transformation. Up to 20,000 characters supported.",
         "examples": [
-          "Transform these product photos into a professional lifestyle scene with warm cinematic lighting, soft natural shadows, and a clean modern background; keep brand details and proportions unchanged."
+          "Transform these product photos into a professional lifestyle scene with warm cARCKHÉtic lighting, soft natural shadows, and a clean modern background; keep brand details and proportions unchanged."
         ]
       },
       "aspect_ratio": {
@@ -10544,7 +10544,7 @@ export const i2iModels = [
           "Black Leather Jacket",
           "White Formal Shirt",
           "Neon Green Hoodie",
-          "Cinematic Lighting",
+          "CARCKHÉtic Lighting",
           "Cyberpunk Lighting"
         ],
         "default": "Voluminous Frizzy Hair"
@@ -10889,7 +10889,7 @@ export const i2iModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "Preserve the original composition, people placements, facial identities, DJ setup, and rooftop party mood from the source image. Transform the entire scene into a tiny miniature rooftop party built on top of a moving RC toy truck driving across a messy apartment floor. Surround the tiny party with giant everyday household objects like shoes, cables, snack packets, books, and soda cans towering like skyscrapers. Keep the same party energy and realistic interactions while introducing playful scale contrast, macro photography depth, cinematic lighting, and highly detailed miniature-world realism."
+          "Preserve the original composition, people placements, facial identities, DJ setup, and rooftop party mood from the source image. Transform the entire scene into a tiny miniature rooftop party built on top of a moving RC toy truck driving across a messy apartment floor. Surround the tiny party with giant everyday household objects like shoes, cables, snack packets, books, and soda cans towering like skyscrapers. Keep the same party energy and realistic interactions while introducing playful scale contrast, macro photography depth, cARCKHÉtic lighting, and highly detailed miniature-world realism."
         ],
         "description": "Text instructions describing the desired transformation. Maximum 2,000 characters.",
         "type": "string",
@@ -11857,7 +11857,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text prompt describing the video.",
         "examples": [
-          "Animates wind effects, camera panning, and subtle movements like blinking or background motion, transforming the image into a compelling cinematic shot."
+          "Animates wind effects, camera panning, and subtle movements like blinking or background motion, transforming the image into a compelling cARCKHÉtic shot."
         ]
       },
       "aspect_ratio": {
@@ -12208,7 +12208,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text prompt describing the desired video content.",
         "examples": [
-          "Animate the character walking through the foggy forest at dawn, swinging the sword gracefully. Add cinematic camera pan and soft ambient lighting."
+          "Animate the character walking through the foggy forest at dawn, swinging the sword gracefully. Add cARCKHÉtic camera pan and soft ambient lighting."
         ]
       },
       "aspect_ratio": {
@@ -12288,7 +12288,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text prompt describing the video.",
         "examples": [
-          "Transform this still image into a dramatic cinematic sequence: the scholar walks slowly through an ancient library where shelves tower endlessly into the shadows. The lantern’s flame flickers, casting moving patterns across scrolls and statues. Dust motes dance in golden light as the camera glides smoothly behind him, then pans upward to reveal an infinite expanse of glowing constellations painted across the ceiling that begin to shimmer and move as if alive."
+          "Transform this still image into a dramatic cARCKHÉtic sequence: the scholar walks slowly through an ancient library where shelves tower endlessly into the shadows. The lantern’s flame flickers, casting moving patterns across scrolls and statues. Dust motes dance in golden light as the camera glides smoothly behind him, then pans upward to reveal an infinite expanse of glowing constellations painted across the ceiling that begin to shimmer and move as if alive."
         ]
       },
       "duration": {
@@ -12443,7 +12443,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "The prompt to generate the video",
         "examples": [
-          "A slow cinematic pan following a knight riding through a dense, foggy forest at dawn, with dramatic lighting casting long shadows and soft rays filtering through the misty trees, emphasizing the mysterious and atmospheric mood."
+          "A slow cARCKHÉtic pan following a knight riding through a dense, foggy forest at dawn, with dramatic lighting casting long shadows and soft rays filtering through the misty trees, emphasizing the mysterious and atmospheric mood."
         ]
       },
       "resolution": {
@@ -12494,7 +12494,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "The prompt to generate the video",
         "examples": [
-          "Animate the glowing stag slowly walking forward, fireflies drifting in the air, soft mist rolling across the clearing, camera gently circling around for a magical cinematic motion."
+          "Animate the glowing stag slowly walking forward, fireflies drifting in the air, soft mist rolling across the clearing, camera gently circling around for a magical cARCKHÉtic motion."
         ]
       },
       "aspect_ratio": {
@@ -12598,7 +12598,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "The prompt to generate the video",
         "examples": [
-          "The motorcycle driving through the neon tunnel, reflections glowing on its body, dynamic tracking shot, cinematic product ad style."
+          "The motorcycle driving through the neon tunnel, reflections glowing on its body, dynamic tracking shot, cARCKHÉtic product ad style."
         ]
       },
       "resolution": {
@@ -13098,7 +13098,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "The prompt to generate the video",
         "examples": [
-          "A small robotic fox exploring a sun-drenched enchanted forest. The fox hops across a sparkling stream, pauses on mossy rocks, and looks curiously at glowing fireflies. Cinematic camera pans follow the fox from behind, then orbit slightly to reveal sunbeams filtering through the canopy. Warm dappled lighting with volumetric light rays and soft particle effects. Gentle ambient forest sounds and faint magical chimes. Dialogue: ‘Everything shines differently under the forest light…’"
+          "A small robotic fox exploring a sun-drenched enchanted forest. The fox hops across a sparkling stream, pauses on mossy rocks, and looks curiously at glowing fireflies. CARCKHÉtic camera pans follow the fox from behind, then orbit slightly to reveal sunbeams filtering through the canopy. Warm dappled lighting with volumetric light rays and soft particle effects. Gentle ambient forest sounds and faint magical chimes. Dialogue: ‘Everything shines differently under the forest light…’"
         ]
       },
       "resolution": {
@@ -13197,7 +13197,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text prompt describing the video.",
         "examples": [
-          "An ancient stone portal deep in an enchanted forest, glowing runes, beams of sunlight breaking through the canopy, cinematic tracking shot, warm colour grading."
+          "An ancient stone portal deep in an enchanted forest, glowing runes, beams of sunlight breaking through the canopy, cARCKHÉtic tracking shot, warm colour grading."
         ]
       },
       "duration": {
@@ -13483,7 +13483,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text prompt describing the video.",
         "examples": [
-          "The camera slowly moves around the woman as the wind gently sways the tall grass. Her hair flows with the breeze, sunlight flickering through passing clouds. The atmosphere feels calm, nostalgic, and cinematic."
+          "The camera slowly moves around the woman as the wind gently sways the tall grass. Her hair flows with the breeze, sunlight flickering through passing clouds. The atmosphere feels calm, nostalgic, and cARCKHÉtic."
         ]
       },
       "resolution": {
@@ -13514,7 +13514,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text prompt describing the video.",
         "examples": [
-          "Camera slowly moves forward over the lake surface as light wind ripples the water. The clouds drift across the mountains, and sunlight flickers on the waves, creating a peaceful cinematic mood."
+          "Camera slowly moves forward over the lake surface as light wind ripples the water. The clouds drift across the mountains, and sunlight flickers on the waves, creating a peaceful cARCKHÉtic mood."
         ]
       },
       "duration": {
@@ -13546,7 +13546,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text prompt describing the video.",
         "examples": [
-          "The camera gently moves around the woman as snowflakes drift through the air. Her expression shifts slightly as the wind brushes her hair. The background lights shimmer softly, creating a calm cinematic mood."
+          "The camera gently moves around the woman as snowflakes drift through the air. Her expression shifts slightly as the wind brushes her hair. The background lights shimmer softly, creating a calm cARCKHÉtic mood."
         ]
       },
       "duration": {
@@ -13618,7 +13618,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text prompt describing the video.",
         "examples": [
-          "Camera glides through vines toward temple entrance, mist disperses as sunlight pierces canopy, birds fly off, subtle dust motes in the air, adventure-style cinematic score."
+          "Camera glides through vines toward temple entrance, mist disperses as sunlight pierces canopy, birds fly off, subtle dust motes in the air, adventure-style cARCKHÉtic score."
         ]
       },
       "mode": {
@@ -13712,7 +13712,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "The prompt to generate the video",
         "examples": [
-          "Cinematic orbit camera move around the pilot in a futuristic hangar, holographic lights flickering, armor reflections shifting, soft mechanical ambience."
+          "CARCKHÉtic orbit camera move around the pilot in a futuristic hangar, holographic lights flickering, armor reflections shifting, soft mechanical ambience."
         ]
       },
       "aspect_ratio": {
@@ -13764,7 +13764,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "The prompt to generate the video",
         "examples": [
-          "Slow cinematic orbit around the floating obsidian throne, holographic runes pulsing gently, drifting quartz shards rotating with soft parallax, molten crystal canyon glowing brighter with movement, and subtle particle storms rising toward the cosmic vortex; maintain original lighting, style, and atmosphere."
+          "Slow cARCKHÉtic orbit around the floating obsidian throne, holographic runes pulsing gently, drifting quartz shards rotating with soft parallax, molten crystal canyon glowing brighter with movement, and subtle particle storms rising toward the cosmic vortex; maintain original lighting, style, and atmosphere."
         ]
       },
       "duration": {
@@ -13804,7 +13804,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "The prompt to generate the video",
         "examples": [
-          "Slow upward camera glide along the staircase, lanterns gently swaying, stardust drifting in soft spirals, nebula clouds subtly shifting, and the cosmic gateway pulsing with rhythmic light; maintain original colors, composition, and celestial atmosphere with smooth cinematic motion."
+          "Slow upward camera glide along the staircase, lanterns gently swaying, stardust drifting in soft spirals, nebula clouds subtly shifting, and the cosmic gateway pulsing with rhythmic light; maintain original colors, composition, and celestial atmosphere with smooth cARCKHÉtic motion."
         ]
       },
       "style": {
@@ -13915,7 +13915,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "The prompt to generate the video",
         "examples": [
-          "Animate the scene with intense fiery motion—lava cracking and flowing down the phoenix wings, embers drifting upward, volcanic smoke swirling dramatically, floating stones shifting with parallax depth; camera performs a slow power-shot push-in toward the phoenix statue while preserving the glowing, high-contrast cinematic atmosphere."
+          "Animate the scene with intense fiery motion—lava cracking and flowing down the phoenix wings, embers drifting upward, volcanic smoke swirling dramatically, floating stones shifting with parallax depth; camera performs a slow power-shot push-in toward the phoenix statue while preserving the glowing, high-contrast cARCKHÉtic atmosphere."
         ]
       },
       "resolution": {
@@ -13958,7 +13958,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "The prompt to generate the video",
         "examples": [
-          "Add slow cinematic camera movement circling the floating lighthouse, orbiting symbol rings rotating gently with parallax depth, ocean waves shimmering and moving naturally, clouds drifting and lightning flashing subtly in the distance, and the lighthouse beam pulsing softly while preserving the original lighting and dramatic mood."
+          "Add slow cARCKHÉtic camera movement circling the floating lighthouse, orbiting symbol rings rotating gently with parallax depth, ocean waves shimmering and moving naturally, clouds drifting and lightning flashing subtly in the distance, and the lighthouse beam pulsing softly while preserving the original lighting and dramatic mood."
         ]
       },
       "resolution": {
@@ -14015,7 +14015,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text prompt describing the video.",
         "examples": [
-          "Add gentle camera drift forward with slight parallax depth, waterfalls flowing softly, clouds slowly moving beneath the island, birds gliding naturally through the scene, and sunlight shifting subtly while maintaining the calm cinematic mood and original lighting."
+          "Add gentle camera drift forward with slight parallax depth, waterfalls flowing softly, clouds slowly moving beneath the island, birds gliding naturally through the scene, and sunlight shifting subtly while maintaining the calm cARCKHÉtic mood and original lighting."
         ]
       },
       "duration": {
@@ -14049,7 +14049,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "The prompt to generate the video",
         "examples": [
-          "Blend the reference scenes into a single cinematic shot with gentle forward camera movement, soft parallax depth between the bridge and forest valley, fog drifting slowly above the river, leaves swaying lightly in the breeze, and sunlight shifting subtly while maintaining a calm, realistic atmosphere."
+          "Blend the reference scenes into a single cARCKHÉtic shot with gentle forward camera movement, soft parallax depth between the bridge and forest valley, fog drifting slowly above the river, leaves swaying lightly in the breeze, and sunlight shifting subtly while maintaining a calm, realistic atmosphere."
         ]
       },
       "aspect_ratio": {
@@ -14097,7 +14097,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text prompt describing the video.",
         "examples": [
-          "Add a slow cinematic orbit around the floating archive, gentle parallax between cloud layers and spires, flowing data streams pulsing softly, fog drifting naturally, and sky colors deepening slightly while preserving the original lighting, scale, and cinematic mood."
+          "Add a slow cARCKHÉtic orbit around the floating archive, gentle parallax between cloud layers and spires, flowing data streams pulsing softly, fog drifting naturally, and sky colors deepening slightly while preserving the original lighting, scale, and cARCKHÉtic mood."
         ]
       },
       "aspect_ratio": {
@@ -14244,7 +14244,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text prompt describing the video.",
         "examples": [
-          "Animate the scene so the camera slowly pushes toward the billboard, the text characters on the woman’s face subtly scrolling and re-forming, rain falling continuously, reflections on the wet road shifting as car headlights flicker, pedestrians making small natural movements while the city lights pulse softly; maintain realistic motion, urban mood, and cinematic pacing."
+          "Animate the scene so the camera slowly pushes toward the billboard, the text characters on the woman’s face subtly scrolling and re-forming, rain falling continuously, reflections on the wet road shifting as car headlights flicker, pedestrians making small natural movements while the city lights pulse softly; maintain realistic motion, urban mood, and cARCKHÉtic pacing."
         ]
       },
       "resolution": {
@@ -14474,7 +14474,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text prompt describing the video.",
         "examples": [
-          "The camera begins on the railway station platform beside a stationary train as morning sunlight filters through the roof. Passengers make small natural movements while the train doors are open. The camera moves forward and enters the train, transitioning smoothly into a window-seat point of view. As the doors close, the train starts moving. The view shifts fully to the window, showing the city passing by outside with gentle motion blur, buildings and trees sliding past. Sunlight reflects on the glass, faint interior reflections appear, and the ride feels calm and realistic with smooth, cinematic motion."
+          "The camera begins on the railway station platform beside a stationary train as morning sunlight filters through the roof. Passengers make small natural movements while the train doors are open. The camera moves forward and enters the train, transitioning smoothly into a window-seat point of view. As the doors close, the train starts moving. The view shifts fully to the window, showing the city passing by outside with gentle motion blur, buildings and trees sliding past. Sunlight reflects on the glass, faint interior reflections appear, and the ride feels calm and realistic with smooth, cARCKHÉtic motion."
         ]
       },
       "duration": {
@@ -14810,7 +14810,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text prompt. Reference uploads via @image_file_1, @video_file_1, @audio_file_1, etc.",
         "examples": [
-          "The character in @image_file_1 performs the moves from @video_file_1 with cinematic lighting."
+          "The character in @image_file_1 performs the moves from @video_file_1 with cARCKHÉtic lighting."
         ]
       },
       "images_list": {
@@ -14909,7 +14909,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Text description guiding the video content between frames.",
         "examples": [
-          "A smooth cinematic transition between two scenes."
+          "A smooth cARCKHÉtic transition between two scenes."
         ]
       },
       "images_list": {
@@ -14977,7 +14977,7 @@ export const i2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "@image1 is the main character reference. A person walking on the beach at sunset, cinematic lighting"
+          "@image1 is the main character reference. A person walking on the beach at sunset, cARCKHÉtic lighting"
         ],
         "type": "string",
         "title": "Prompt",
@@ -15508,7 +15508,7 @@ export const i2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "@image1 is the main character reference. A person walking on the beach at sunset, cinematic lighting"
+          "@image1 is the main character reference. A person walking on the beach at sunset, cARCKHÉtic lighting"
         ],
         "type": "string",
         "title": "Prompt",
@@ -15854,7 +15854,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Video description. Use @image1…@image9 to reference images and @audio1…@audio3 for audio. To use a character sheet, reference it with @character:<request_id> (from a completed Seedance 2 Character generation). To use a trained Omni Reference character, reference it with @omni-character:<character_id> where character_id is the value returned by Omni Reference Train Character (e.g. char_1775422630065_4vbana). Both methods can be combined in the same prompt. Multiple characters are supported. Example: '@omni-character:char_1775422630065_4vbana walking through a neon-lit city at night'.",
         "examples": [
-          "@image1 is the main character. The person walks along a city street at sunset, cinematic lighting."
+          "@image1 is the main character. The person walks along a city street at sunset, cARCKHÉtic lighting."
         ]
       },
       "images_list": {
@@ -15926,7 +15926,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Video description. Use @image1…@image9 to reference images and @audio1…@audio3 for audio. To use a character sheet, reference it with @character:<request_id> (from a completed Seedance 2 Character generation). To use a trained Omni Reference character, reference it with @omni-character:<character_id> where character_id is the value returned by Omni Reference Train Character (e.g. char_1775422630065_4vbana). Both methods can be combined in the same prompt. Multiple characters are supported. Example: '@omni-character:char_1775422630065_4vbana walking through a neon-lit city at night'.",
         "examples": [
-          "@image1 is the main character. The person walks along a city street at sunset, cinematic lighting."
+          "@image1 is the main character. The person walks along a city street at sunset, cARCKHÉtic lighting."
         ]
       },
       "images_list": {
@@ -16276,7 +16276,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Video description. Use @image1…@image9 to reference images, @video1…@video3 for videos, and @audio1…@audio3 for audio. Use @character:<request_id> for a Seedance 2 character sheet or @omni-character:<char_id> for a trained Kinovi character. Multiple characters are supported.",
         "examples": [
-          "@image1 is the main character. The person walks along a city street at sunset, cinematic lighting."
+          "@image1 is the main character. The person walks along a city street at sunset, cARCKHÉtic lighting."
         ]
       },
       "images_list": {
@@ -16361,7 +16361,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Video description. Use @image1…@image9 to reference images, @video1…@video3 for videos, and @audio1…@audio3 for audio. Use @character:<request_id> for a Seedance 2 character sheet or @omni-character:<char_id> for a trained Kinovi character. Multiple characters are supported.",
         "examples": [
-          "@image1 is the main character. The person walks along a city street at sunset, cinematic lighting."
+          "@image1 is the main character. The person walks along a city street at sunset, cARCKHÉtic lighting."
         ]
       },
       "images_list": {
@@ -16577,7 +16577,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Optional text description guiding the motion and camera movement.",
         "examples": [
-          "Camera slowly pans left, parallax depth, cinematic lighting."
+          "Camera slowly pans left, parallax depth, cARCKHÉtic lighting."
         ]
       },
       "aspect_ratio": {
@@ -16635,7 +16635,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Optional text description guiding the video motion.",
         "examples": [
-          "Slow cinematic pan, dramatic lighting shift."
+          "Slow cARCKHÉtic pan, dramatic lighting shift."
         ]
       },
       "aspect_ratio": {
@@ -16696,7 +16696,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Optional text description guiding the video motion.",
         "examples": [
-          "Slow cinematic pan, dramatic lighting shift."
+          "Slow cARCKHÉtic pan, dramatic lighting shift."
         ]
       },
       "aspect_ratio": {
@@ -16743,7 +16743,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Video description. Use @image1…@image9 to reference images, @video1…@video3 for videos, and @audio1…@audio3 for audio. Use @character:<request_id> for a Seedance 2 character sheet or @omni-character:<char_id> for a trained Kinovi character. Multiple characters are supported.",
         "examples": [
-          "@image1 is the main character. The person walks along a city street at sunset, cinematic lighting."
+          "@image1 is the main character. The person walks along a city street at sunset, cARCKHÉtic lighting."
         ]
       },
       "images_list": {
@@ -16828,7 +16828,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Video description. Use @image1…@image9 to reference images, @video1…@video3 for videos, and @audio1…@audio3 for audio. Use @character:<request_id> for a Seedance 2 character sheet or @omni-character:<char_id> for a trained Kinovi character. Multiple characters are supported.",
         "examples": [
-          "@image1 is the main character. The person walks along a city street at sunset, cinematic lighting."
+          "@image1 is the main character. The person walks along a city street at sunset, cARCKHÉtic lighting."
         ]
       },
       "images_list": {
@@ -16972,7 +16972,7 @@ export const i2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "The camera begins on the railway station platform beside a stationary train as morning sunlight filters through the roof. Passengers make small natural movements while the train doors are open. The camera moves forward and enters the train, transitioning smoothly into a window-seat point of view. As the doors close, the train starts moving. The view shifts fully to the window, showing the city passing by outside with gentle motion blur, buildings and trees sliding past. Sunlight reflects on the glass, faint interior reflections appear, and the ride feels calm and realistic with smooth, cinematic motion."
+          "The camera begins on the railway station platform beside a stationary train as morning sunlight filters through the roof. Passengers make small natural movements while the train doors are open. The camera moves forward and enters the train, transitioning smoothly into a window-seat point of view. As the doors close, the train starts moving. The view shifts fully to the window, showing the city passing by outside with gentle motion blur, buildings and trees sliding past. Sunlight reflects on the glass, faint interior reflections appear, and the ride feels calm and realistic with smooth, cARCKHÉtic motion."
         ],
         "description": "Text prompt describing the video.",
         "type": "string",
@@ -17928,7 +17928,7 @@ export const i2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "Add a slow cinematic orbit around the subject, gentle parallax depth, fog drifting naturally, sky colors shifting while preserving original lighting and mood."
+          "Add a slow cARCKHÉtic orbit around the subject, gentle parallax depth, fog drifting naturally, sky colors shifting while preserving original lighting and mood."
         ],
         "description": "Text prompt describing the video motion and style.",
         "type": "string",
@@ -18021,7 +18021,7 @@ export const i2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "Cinematic slow dolly forward through a surreal neon cityscape at night, rain-slicked streets reflecting towers of light, shallow depth of field, photorealistic 4K quality."
+          "CARCKHÉtic slow dolly forward through a surreal neon cityscape at night, rain-slicked streets reflecting towers of light, shallow depth of field, photorealistic 4K quality."
         ],
         "description": "Text prompt describing the video motion and style.",
         "type": "string",
@@ -18114,7 +18114,7 @@ export const i2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A slow cinematic push toward a subject on a sunlit rooftop, gentle breeze in the hair."
+          "A slow cARCKHÉtic push toward a subject on a sunlit rooftop, gentle breeze in the hair."
         ],
         "description": "Text prompt guiding the video animation.",
         "type": "string",
@@ -18478,7 +18478,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Optional text description guiding the video motion.",
         "examples": [
-          "Slow cinematic pan, dramatic lighting shift."
+          "Slow cARCKHÉtic pan, dramatic lighting shift."
         ]
       },
       "aspect_ratio": {
@@ -18587,7 +18587,7 @@ export const i2vModels = [
         "name": "prompt",
         "description": "Video description. Use @image1…@image9 to reference images, @video1…@video3 for videos, and @audio1…@audio3 for audio. Use @character:<request_id> for a Seedance 2 character sheet or @omni-character:<char_id> for a trained Kinovi character. Multiple characters are supported.",
         "examples": [
-          "@image1 is the main character. The person walks along a city street at sunset, cinematic lighting."
+          "@image1 is the main character. The person walks along a city street at sunset, cARCKHÉtic lighting."
         ]
       },
       "images_list": {
@@ -18761,7 +18761,7 @@ export const i2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "Animate the park scene with gentle wind moving the trees, subtle water ripples, and a slow cinematic push forward."
+          "Animate the park scene with gentle wind moving the trees, subtle water ripples, and a slow cARCKHÉtic push forward."
         ],
         "description": "Text prompt describing the desired motion and style.",
         "type": "string",
@@ -18969,7 +18969,7 @@ export const i2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "Create a calm cinematic park sequence. Use the images for environment style, the video clips for camera motion and street rhythm, and the audio as mood reference."
+          "Create a calm cARCKHÉtic park sequence. Use the images for environment style, the video clips for camera motion and street rhythm, and the audio as mood reference."
         ],
         "description": "Text prompt describing the desired video, referencing the provided images, video clips, and audio as environment, motion, and mood cues.",
         "type": "string",
@@ -19061,7 +19061,7 @@ export const i2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "Create a calm cinematic park sequence. Use the images for environment style, the video clips for camera motion and street rhythm, and the audio as mood reference."
+          "Create a calm cARCKHÉtic park sequence. Use the images for environment style, the video clips for camera motion and street rhythm, and the audio as mood reference."
         ],
         "description": "Text prompt describing the desired video, referencing the provided images, video clips, and audio as environment, motion, and mood cues.",
         "type": "string",
@@ -19289,7 +19289,7 @@ export const i2vModels = [
     "inputs": {
       "prompt": {
         "examples": [
-          "A slow cinematic push toward a subject on a sunlit rooftop, gentle breeze in the hair."
+          "A slow cARCKHÉtic push toward a subject on a sunlit rooftop, gentle breeze in the hair."
         ],
         "description": "Text prompt guiding the video animation.",
         "type": "string",
@@ -19792,7 +19792,7 @@ export const v2vModels = [
     "videoField": "video_url",
     "imageField": "image_url",
     "hasPrompt": true,
-    "description": "Bring your characters and worlds to life with AI Dance Effects — a creative video effect that adds playful, dynamic, and cinematic motion to your generations.",
+    "description": "Bring your characters and worlds to life with AI Dance Effects — a creative video effect that adds playful, dynamic, and cARCKHÉtic motion to your generations.",
     "provider": "muapi",
     "provider_name": "Muapi"
   },

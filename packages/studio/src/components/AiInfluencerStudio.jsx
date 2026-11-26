@@ -375,7 +375,7 @@ export default function AiInfluencerStudio({
         if (opt?.promptVal) parts.push(opt.promptVal);
       })
     );
-    let prompt = "Ultra-realistic professional portrait photograph of an AI influencer character, 8k resolution, cinematic lighting, sharp detail";
+    let prompt = "Ultra-realistic professional portrait photograph of an AI influencer character, 8k resolution, cARCKHÉtic lighting, sharp detail";
     if (parts.length) prompt += ", " + parts.join(", ");
     if (customPrompt.trim()) prompt += ", " + customPrompt.trim();
     return prompt;

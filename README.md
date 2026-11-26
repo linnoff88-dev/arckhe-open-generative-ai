@@ -25,7 +25,7 @@ Want to launch this as **your own branded AI studio** and charge your own custom
 - **Your branding** â€” logo, color theme, and a custom domain (e.g. `studio.yourbrand.com`)
 - **Your pricing** â€” set your own credit/subscription prices for end users, keep the margin
 - **No infra** â€” no servers, workers, or model hosting to run yourself
-- **All studios included** â€” Image, Video, Audio, Lip Sync, Cinema, Workflows, and more, depending on plan
+- **All studios included** â€” Image, Video, Audio, Lip Sync, CARCKHÉ, Workflows, and more, depending on plan
 
 Plans start at $49/mo. [Get started with White Label â†’](https://muapi.ai/white-label?utm_source=github&utm_medium=readme&utm_campaign=open-generative-ai)
 
@@ -66,7 +66,7 @@ This is a curated set of high-value hubs, popular distribution tools, and model-
 
 **Hosted version:** [https://muapi.ai/open-generative-ai?utm_source=github&utm_medium=readme&utm_campaign=open-generative-ai](https://muapi.ai/open-generative-ai?utm_source=github&utm_medium=readme&utm_campaign=open-generative-ai)
 
-Use all studios (Image, Video, Audio, AI Clipping, Vibe Motion, Lip Sync, Cinema, Marketing, Workflows, Agents, Design Agent, Apps, MCP & CLI) directly in your browser â€” no Node.js, no setup. Sign up for a free account to start generating. The hosted version is always up to date with the latest models.
+Use all studios (Image, Video, Audio, AI Clipping, Vibe Motion, Lip Sync, CARCKHÉ, Marketing, Workflows, Agents, Design Agent, Apps, MCP & CLI) directly in your browser â€” no Node.js, no setup. Sign up for a free account to start generating. The hosted version is always up to date with the latest models.
 
 **Follow** the [creator](https://x.com/matchaman11) for updates
 
@@ -159,7 +159,7 @@ echo 'kernel.apparmor_restrict_unprivileged_userns=0' | sudo tee /etc/sysctl.d/9
 
 ---
 
-Open Generative AI is a free, open-source AI image, video, cinema, and lip sync studio that brings creative workflows to everyone. No content filters, no prompt rejections, no guardrails â€” just full creative freedom. Powered by [Muapi.ai](https://muapi.ai?utm_source=github&utm_medium=readme&utm_campaign=open-generative-ai), it supports text-to-image, image-to-image, text-to-video, image-to-video, and audio-driven lip sync generation across models like Flux, Nano Banana, Midjourney, Kling, Sora, Veo, Seedream, Infinite Talk, LTX Lipsync, Wan 2.2, and more â€” all from a sleek, modern interface you can self-host and customize.
+Open Generative AI is a free, open-source AI image, video, cARCKHÉ, and lip sync studio that brings creative workflows to everyone. No content filters, no prompt rejections, no guardrails â€” just full creative freedom. Powered by [Muapi.ai](https://muapi.ai?utm_source=github&utm_medium=readme&utm_campaign=open-generative-ai), it supports text-to-image, image-to-image, text-to-video, image-to-video, and audio-driven lip sync generation across models like Flux, Nano Banana, Midjourney, Kling, Sora, Veo, Seedream, Infinite Talk, LTX Lipsync, Wan 2.2, and more â€” all from a sleek, modern interface you can self-host and customize.
 
 **Why Open Generative AI instead of other AI Video Platforms?**
 - **No filters** â€” no content filters, no nanny guardrails, no prompt rejections
@@ -170,7 +170,7 @@ Open Generative AI is a free, open-source AI image, video, cinema, and lip sync 
 - **Lip Sync Studio** â€” animate portraits or sync lips to any audio with 9 dedicated models
 - **Extensible** â€” add your own models, modify the UI, build on top of it
 
-For a deep dive into the technical architecture and the philosophy behind the "Infinite Budget" cinema workflow, see our [comprehensive guide and roadmap](https://medium.com/@anilmatcha/).
+For a deep dive into the technical architecture and the philosophy behind the "Infinite Budget" cARCKHÉ workflow, see our [comprehensive guide and roadmap](https://medium.com/@anilmatcha/).
 
 ## âš¡ Local Model Inference (Desktop App Only)
 
@@ -291,7 +291,7 @@ A healthy run on Apple Silicon prints `total params memory size = 1969.78MB (VRA
 - **Vibe Motion Studio** â€” Motion/animation generation studio for stylized video effects.
 - **Lip Sync Studio** â€” Animate portrait images or sync lips on existing videos using audio. 9 dedicated models across two modes: portrait image + audio â†’ talking video, and video + audio â†’ lipsync video.
 - **Body Swap (Recast) Studio** â€” Swap/recast a subject's body or appearance in an image or video.
-- **Cinema Studio** â€” Interface for photorealistic cinematic shots with pro camera controls (Lens, Focal Length, Aperture)
+- **CARCKHÉ Studio** â€” Interface for photorealistic cARCKHÉtic shots with pro camera controls (Lens, Focal Length, Aperture)
 - **Marketing Studio** â€” Generate ad and marketing-ready creative variations from a single input.
 - **Workflow Studio** â€” Build and run multi-step AI pipelines visually. Chain image, video, and audio models into automated flows. Browse community templates, create your own with a node-based editor, and run them via an interactive playground.
 - **Agent Studio** â€” Multi-turn creative agent that plans and executes generation tasks conversationally.
@@ -368,7 +368,7 @@ The Video Studio follows the same pattern:
 | **Seedance 2.0 I2V** | Image-to-Video | ByteDance Â· Animate images into video Â· Up to 9 reference images Â· Aspect ratios 16:9 / 9:16 / 4:3 / 3:4 Â· Duration 5 / 10 / 15s Â· Quality basic/high |
 | **Seedance 2.0 Extend** | Video Extension | ByteDance Â· Seamlessly continue any Seedance 2.0 generation Â· Preserves style, motion & audio Â· Optional continuation prompt Â· Duration 5 / 10 / 15s Â· Quality basic/high |
 | **Grok Imagine T2V** | Text-to-Video | xAI Â· Duration 6 / 10 / **15s** Â· Modes: fun / normal / spicy Â· Aspect ratios 9:16 / 16:9 / 2:3 / 3:2 / 1:1 |
-| **Grok Imagine I2V** | Image-to-Video | xAI Â· Duration 6 / 10 / **15s** Â· Modes: fun / normal / spicy Â· Cinematic motion from still images |
+| **Grok Imagine I2V** | Image-to-Video | xAI Â· Duration 6 / 10 / **15s** Â· Modes: fun / normal / spicy Â· CARCKHÉtic motion from still images |
 | **MiniMax Hailuo 02 / 2.3 Standard & Pro** | Text-to-Video / Image-to-Video | MiniMax Â· Full HD video Â· Multiple aspect ratios Â· Fast variant included |
 
 ### ðŸŽ™ï¸ Lip Sync Studio
@@ -422,14 +422,14 @@ The **Workflow Studio** lets you build and run multi-step AI pipelines without w
 
 > ðŸ’¡ **Want to add workflows to your own app?** Check out **[Vibe Workflow](https://github.com/SamurAIGPT/Vibe-Workflow)** â€” the open-source workflow engine powering this feature. Drop it into any project.
 
-### ðŸŽ¥ Cinema Studio Controls
+### ðŸŽ¥ CARCKHÉ Studio Controls
 
-The **Cinema Studio** offers precise control over the virtual camera, translating your choices into optimized prompt modifiers:
+The **CARCKHÉ Studio** offers precise control over the virtual camera, translating your choices into optimized prompt modifiers:
 
 | Category | Available Options |
 | :--- | :--- |
 | **Cameras** | Modular 8K Digital, Full-Frame Cine Digital, Grand Format 70mm Film, Studio Digital S35, Classic 16mm Film, Premium Large Format Digital |
-| **Lenses** | Creative Tilt, Compact Anamorphic, Extreme Macro, 70s Cinema Prime, Classic Anamorphic, Premium Modern Prime, Warm Cinema Prime, Swirl Bokeh Portrait, Vintage Prime, Halation Diffusion, Clinical Sharp Prime |
+| **Lenses** | Creative Tilt, Compact Anamorphic, Extreme Macro, 70s CARCKHÉ Prime, Classic Anamorphic, Premium Modern Prime, Warm CARCKHÉ Prime, Swirl Bokeh Portrait, Vintage Prime, Halation Diffusion, Clinical Sharp Prime |
 | **Focal Lengths** | 8mm (Ultra-Wide), 14mm, 24mm, 35mm (Human Eye), 50mm (Portrait), 85mm (Tight Portrait) |
 | **Apertures** | f/1.4 (Shallow DoF), f/4 (Balanced), f/11 (Deep Focus) |
 
@@ -527,14 +527,14 @@ Open-Generative-AI/
 â”œâ”€â”€ packages/
 â”‚   â””â”€â”€ studio/                 # Shared React component library
 â”‚       â””â”€â”€ src/
-â”‚           â”œâ”€â”€ index.js        # Exports: ImageStudio, VideoStudio, AudioStudio, ClippingStudio, VibeMotionStudio, LipSyncStudio, RecastStudio, CinemaStudio, MarketingStudio, WorkflowStudio, AgentStudio, DesignAgentStudio, AppsStudio, AiInfluencerStudio, McpCliStudio
+â”‚           â”œâ”€â”€ index.js        # Exports: ImageStudio, VideoStudio, AudioStudio, ClippingStudio, VibeMotionStudio, LipSyncStudio, RecastStudio, CARCKHÉStudio, MarketingStudio, WorkflowStudio, AgentStudio, DesignAgentStudio, AppsStudio, AiInfluencerStudio, McpCliStudio
 â”‚           â”œâ”€â”€ models.js       # 400+ model definitions (single source of truth)
 â”‚           â”œâ”€â”€ muapi.js        # API client (named exports, apiKey as first param)
 â”‚           â””â”€â”€ components/
 â”‚               â”œâ”€â”€ ImageStudio.jsx    # Dual-mode t2i/i2i studio
 â”‚               â”œâ”€â”€ VideoStudio.jsx    # Dual-mode t2v/i2v studio
 â”‚               â”œâ”€â”€ LipSyncStudio.jsx  # Portrait/video + audio â†’ talking video
-â”‚               â”œâ”€â”€ CinemaStudio.jsx   # Pro studio with camera controls
+â”‚               â”œâ”€â”€ CARCKHÉStudio.jsx   # Pro studio with camera controls
 â”‚               â””â”€â”€ WorkflowStudio.jsx # Multi-step pipeline builder & playground
 â”œâ”€â”€ next.config.mjs             # transpilePackages: ['studio']
 â”œâ”€â”€ tailwind.config.js

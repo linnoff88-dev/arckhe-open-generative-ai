@@ -5,7 +5,7 @@ import { buildNanoBananaPrompt, CAMERA_MAP, LENS_MAP, FOCAL_PERSPECTIVE, APERTUR
 import { AuthModal } from './AuthModal.js';
 import { t } from '../lib/i18n.js';
 
-export function CinemaStudio() {
+export function CARCKHÉStudio() {
     const container = document.createElement('div');
     container.className = 'w-full h-full flex flex-col items-center justify-center bg-black relative overflow-hidden';
 
@@ -28,9 +28,9 @@ export function CinemaStudio() {
     const heroSection = document.createElement('div');
     heroSection.className = 'flex flex-col items-center justify-center text-center px-4 animate-fade-in-up';
     heroSection.innerHTML = `
-        <div class="mb-4 text-xs font-bold text-white/40 tracking-[0.2em] uppercase">${t('cinema.tagline')}</div>
+        <div class="mb-4 text-xs font-bold text-white/40 tracking-[0.2em] uppercase">${t('cARCKHÉ.tagline')}</div>
         <h1 class="text-4xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-b from-white to-white/50 tracking-tight leading-tight mb-2">
-            ${t('cinema.headline')}
+            ${t('cARCKHÉ.headline')}
         </h1>
     `;
     container.appendChild(heroSection);
@@ -107,7 +107,7 @@ export function CinemaStudio() {
 
     // Textarea
     const textarea = document.createElement('textarea');
-    textarea.placeholder = t('cinema.placeholder');
+    textarea.placeholder = t('cARCKHÉ.placeholder');
     textarea.className = 'flex-1 bg-transparent border-none text-white text-lg font-medium placeholder:text-white/20 focus:outline-none resize-none h-[28px] leading-relaxed overflow-hidden';
     textarea.style.height = 'auto'; // Auto-grow check
     textarea.rows = 1;
@@ -188,7 +188,7 @@ export function CinemaStudio() {
     // Camera Builder Toggle Button
     const cameraBuilderBtn = document.createElement('button');
     cameraBuilderBtn.className = 'flex items-center gap-1.5 px-3 py-1.5 text-[10px] font-bold text-white/50 hover:text-white transition-colors bg-white/5 hover:bg-white/10 rounded-lg border border-white/5';
-    cameraBuilderBtn.setAttribute('data-tooltip', t('cinema.builderTooltip'));
+    cameraBuilderBtn.setAttribute('data-tooltip', t('cARCKHÉ.builderTooltip'));
     cameraBuilderBtn.innerHTML = `<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg> Builder`;
     settingsToolbar.appendChild(cameraBuilderBtn);
 
@@ -204,7 +204,7 @@ export function CinemaStudio() {
     const summaryCard = document.createElement('button');
     // Removed 'hidden' class, added 'flex' and refined width constraints for mobile
     summaryCard.className = 'flex flex-col items-start justify-center px-4 py-2 bg-[#2a2a2a] rounded-xl border border-white/5 hover:border-white/20 transition-colors text-left flex-1 min-w-[100px] md:min-w-[140px] max-w-[240px] h-[56px] relative group overflow-hidden';
-    summaryCard.setAttribute('data-tooltip', t('cinema.cameraSettings'));
+    summaryCard.setAttribute('data-tooltip', t('cARCKHÉ.cameraSettings'));
 
     // Dot indicator
     const dot = document.createElement('div');
@@ -236,8 +236,8 @@ export function CinemaStudio() {
     // Generate Button
     const generateBtn = document.createElement('button');
     generateBtn.className = 'h-[56px] px-8 bg-[#22d3ee] text-black rounded-xl font-black text-xs uppercase hover:bg-white transition-colors shadow-lg disabled:opacity-50 disabled:cursor-not-allowed';
-    generateBtn.setAttribute('data-tooltip', 'Generate cinema shot');
-    generateBtn.innerHTML = t('cinema.generateBtn');
+    generateBtn.setAttribute('data-tooltip', 'Generate cARCKHÉ shot');
+    generateBtn.innerHTML = t('cARCKHÉ.generateBtn');
 
     rightGroup.appendChild(summaryCard);
     rightGroup.appendChild(generateBtn);
@@ -258,7 +258,7 @@ export function CinemaStudio() {
     
     builderCard.innerHTML = `
         <div class="flex items-center justify-between mb-4">
-            <h4 class="text-xs font-bold text-white">${t('cinema.cameraBuilder')}</h4>
+            <h4 class="text-xs font-bold text-white">${t('cARCKHÉ.cameraBuilder')}</h4>
             <button id="close-builder-btn" class="text-white/40 hover:text-white transition-colors">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
             </button>
@@ -266,25 +266,25 @@ export function CinemaStudio() {
 
         <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4">
             <div class="flex flex-col gap-1.5">
-                <label class="text-[10px] font-bold text-muted uppercase">${t('cinema.camera')}</label>
+                <label class="text-[10px] font-bold text-muted uppercase">${t('cARCKHÉ.camera')}</label>
                 <select id="builder-camera" class="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-primary/50">
                     ${Object.keys(CAMERA_MAP).map(c => `<option value="${c}" ${c === currentSettings.camera ? 'selected' : ''}>${c}</option>`).join('')}
                 </select>
             </div>
             <div class="flex flex-col gap-1.5">
-                <label class="text-[10px] font-bold text-muted uppercase">${t('cinema.lens')}</label>
+                <label class="text-[10px] font-bold text-muted uppercase">${t('cARCKHÉ.lens')}</label>
                 <select id="builder-lens" class="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-primary/50">
                     ${Object.keys(LENS_MAP).map(l => `<option value="${l}" ${l === currentSettings.lens ? 'selected' : ''}>${l}</option>`).join('')}
                 </select>
             </div>
             <div class="flex flex-col gap-1.5">
-                <label class="text-[10px] font-bold text-muted uppercase">${t('cinema.focal')}</label>
+                <label class="text-[10px] font-bold text-muted uppercase">${t('cARCKHÉ.focal')}</label>
                 <select id="builder-focal" class="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-primary/50">
                     ${Object.keys(FOCAL_PERSPECTIVE).map(f => `<option value="${f}" ${f === currentSettings.focal ? 'selected' : ''}>${f}mm</option>`).join('')}
                 </select>
             </div>
             <div class="flex flex-col gap-1.5">
-                <label class="text-[10px] font-bold text-muted uppercase">${t('cinema.aperture')}</label>
+                <label class="text-[10px] font-bold text-muted uppercase">${t('cARCKHÉ.aperture')}</label>
                 <select id="builder-aperture" class="w-full bg-white/5 border border-white/10 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-primary/50">
                     ${Object.keys(APERTURE_EFFECT).map(a => `<option value="${a}" ${a === currentSettings.aperture ? 'selected' : ''}>${a}</option>`).join('')}
                 </select>
@@ -292,10 +292,10 @@ export function CinemaStudio() {
         </div>
 
         <div class="flex flex-col gap-2">
-            <label class="text-[10px] font-bold text-muted uppercase">${t('cinema.preview')}</label>
+            <label class="text-[10px] font-bold text-muted uppercase">${t('cARCKHÉ.preview')}</label>
             <div id="builder-preview" class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-2.5 text-white text-xs min-h-[40px]"></div>
             <button id="apply-builder-btn" class="px-4 py-2 bg-primary text-black rounded-lg text-xs font-bold hover:shadow-glow transition-all">
-                ${t('cinema.useSetup')}
+                ${t('cARCKHÉ.useSetup')}
             </button>
         </div>
     `;
@@ -326,7 +326,7 @@ export function CinemaStudio() {
         const preview = buildNanoBananaPrompt('', camera, lens, focal, aperture);
         const previewEl = builderCard.querySelector('#builder-preview');
         if (previewEl) {
-            previewEl.textContent = preview || t('cinema.selectSettings');
+            previewEl.textContent = preview || t('cARCKHÉ.selectSettings');
         }
     };
     
@@ -366,7 +366,7 @@ export function CinemaStudio() {
 
     const historyLabel = document.createElement('div');
     historyLabel.className = 'text-[9px] font-bold text-white/40 uppercase tracking-widest mb-2';
-    historyLabel.textContent = t('cinema.history');
+    historyLabel.textContent = t('cARCKHÉ.history');
     historySidebar.appendChild(historyLabel);
 
     const historyList = document.createElement('div');
@@ -402,9 +402,9 @@ export function CinemaStudio() {
         return btn;
     };
 
-    const regenerateBtn = createActionBtn(t('cinema.regenerate'));
-    const downloadBtn = createActionBtn(t('cinema.download'), true);
-    const newPromptBtn = createActionBtn(t('cinema.newShot'));
+    const regenerateBtn = createActionBtn(t('cARCKHÉ.regenerate'));
+    const downloadBtn = createActionBtn(t('cARCKHÉ.download'), true);
+    const newPromptBtn = createActionBtn(t('cARCKHÉ.newShot'));
 
     canvasControls.appendChild(regenerateBtn);
     canvasControls.appendChild(downloadBtn);
@@ -423,7 +423,7 @@ export function CinemaStudio() {
             thumb.innerHTML = `
                 <img src="${entry.url}" class="w-full h-full object-cover opacity-80 group-hover/thumb:opacity-100 transition-opacity">
                 <div class="absolute inset-0 bg-black/50 opacity-0 group-hover/thumb:opacity-100 transition-opacity flex items-center justify-center">
-                    <span class="text-[8px] font-bold text-white uppercase">${t('cinema.load')}</span>
+                    <span class="text-[8px] font-bold text-white uppercase">${t('cARCKHÉ.load')}</span>
                 </div>
             `;
 
@@ -434,7 +434,7 @@ export function CinemaStudio() {
 
     const addToHistory = (entry) => {
         generationHistory.unshift(entry);
-        localStorage.setItem('cinema_history', JSON.stringify(generationHistory.slice(0, 50)));
+        localStorage.setItem('cARCKHÉ_history', JSON.stringify(generationHistory.slice(0, 50)));
         renderHistory();
     };
 
@@ -497,7 +497,7 @@ export function CinemaStudio() {
 
     // Load saved history
     try {
-        const saved = JSON.parse(localStorage.getItem('cinema_history') || '[]');
+        const saved = JSON.parse(localStorage.getItem('cARCKHÉ_history') || '[]');
         if (saved.length > 0) {
             saved.forEach(e => generationHistory.push(e));
             renderHistory();
@@ -521,7 +521,7 @@ export function CinemaStudio() {
             const blobUrl = URL.createObjectURL(blob);
             const a = document.createElement('a');
             a.href = blobUrl;
-            a.download = `cinema-shot-${Date.now()}.jpg`;
+            a.download = `cARCKHÉ-shot-${Date.now()}.jpg`;
             document.body.appendChild(a);
             a.click();
             document.body.removeChild(a);
@@ -545,7 +545,7 @@ export function CinemaStudio() {
         }
 
         generateBtn.disabled = true;
-        generateBtn.innerHTML = t('cinema.shooting');
+        generateBtn.innerHTML = t('cARCKHÉ.shooting');
 
         // Compile Prompt
         const finalPrompt = buildNanoBananaPrompt(
@@ -584,10 +584,10 @@ export function CinemaStudio() {
 
         } catch (e) {
             console.error(e);
-            alert(t('cinema.generationFailed') + e.message);
+            alert(t('cARCKHÉ.generationFailed') + e.message);
         } finally {
             generateBtn.disabled = false;
-            generateBtn.innerHTML = t('cinema.generateBtn');
+            generateBtn.innerHTML = t('cARCKHÉ.generateBtn');
         }
     };
 

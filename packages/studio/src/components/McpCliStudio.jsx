@@ -32,7 +32,7 @@ muapi image generate "a cyberpunk city" \\
     title: 'Generative Media Skills',
     icon: FaStar,
     description:
-      'Multimodal toolkit for Claude Code, Cursor, and Gemini CLI. Cinema Director, Nano-Banana, UI Designer, Logo Creator, Seedance 2, AI Clipping, and YouTube Shorts presets. Agent-native with JSON outputs and semantic exit codes.',
+      'Multimodal toolkit for Claude Code, Cursor, and Gemini CLI. CARCKHÉ Director, Nano-Banana, UI Designer, Logo Creator, Seedance 2, AI Clipping, and YouTube Shorts presets. Agent-native with JSON outputs and semantic exit codes.',
     code: `npx skills add SamurAIGPT/Generative-Media-Skills --all`,
     href: 'https://github.com/SamurAIGPT/Generative-Media-Skills',
   },
@@ -74,7 +74,7 @@ export default function McpCliStudio() {
           <h1 className="text-4xl md:text-5xl font-bold tracking-tight">MCP &amp; CLI</h1>
           <p className="text-white/60 text-base md:text-lg max-w-2xl">
             Use Open Generative AI from your terminal, your IDE, or any MCP-compatible
-            assistant. Generate cinematic images, videos, and audio across 100+ models —
+            assistant. Generate cARCKHÉtic images, videos, and audio across 100+ models —
             without leaving your workflow.
           </p>
         </section>

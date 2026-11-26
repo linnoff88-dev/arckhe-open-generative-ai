@@ -31,9 +31,9 @@ function navigate(page) {
       import('./components/VideoStudio.js').then(({ VideoStudio }) => {
         wrapper.appendChild(VideoStudio());
       });
-    } else if (page === 'cinema') {
-      import('./components/CinemaStudio.js').then(({ CinemaStudio }) => {
-        wrapper.appendChild(CinemaStudio());
+    } else if (page === 'cARCKHÉ') {
+      import('./components/CARCKHÉStudio.js').then(({ CARCKHÉStudio }) => {
+        wrapper.appendChild(CARCKHÉStudio());
       });
     } else if (page === 'lipsync') {
       import('./components/LipSyncStudio.js').then(({ LipSyncStudio }) => {

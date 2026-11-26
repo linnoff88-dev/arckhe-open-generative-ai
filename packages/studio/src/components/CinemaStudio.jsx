@@ -25,22 +25,22 @@ import {
 // ─── Constants (inlined from promptUtils) ───────────────────────────────────
 
 const CAMERA_MAP = {
-  "Modular 8K Digital": "modular 8K digital cinema camera",
-  "Full-Frame Cine Digital": "full-frame digital cinema camera",
+  "Modular 8K Digital": "modular 8K digital cARCKHÉ camera",
+  "Full-Frame Cine Digital": "full-frame digital cARCKHÉ camera",
   "Grand Format 70mm Film": "grand format 70mm film camera",
   "Studio Digital S35": "Super 35 studio digital camera",
   "Classic 16mm Film": "classic 16mm film camera",
-  "Premium Large Format Digital": "premium large-format digital cinema camera",
+  "Premium Large Format Digital": "premium large-format digital cARCKHÉ camera",
 };
 
 const LENS_MAP = {
   "Creative Tilt Lens": "creative tilt lens effect",
   "Compact Anamorphic": "compact anamorphic lens",
   "Extreme Macro": "extreme macro lens",
-  "70s Cinema Prime": "1970s cinema prime lens",
+  "70s CARCKHÉ Prime": "1970s cARCKHÉ prime lens",
   "Classic Anamorphic": "classic anamorphic lens",
   "Premium Modern Prime": "premium modern prime lens",
-  "Warm Cinema Prime": "warm-toned cinema prime lens",
+  "Warm CARCKHÉ Prime": "warm-toned cARCKHÉ prime lens",
   "Swirl Bokeh Portrait": "swirl bokeh portrait lens",
   "Vintage Prime": "vintage prime lens",
   "Halation Diffusion": "halation diffusion filter",
@@ -93,7 +93,7 @@ const FOCAL_PERSPECTIVE = {
   8: "ultra-wide perspective",
   14: "wide-angle perspective",
   24: "wide-angle dynamic perspective",
-  35: "natural cinematic perspective",
+  35: "natural cARCKHÉtic perspective",
   50: "standard portrait perspective",
   85: "classic portrait perspective",
 };
@@ -105,27 +105,27 @@ const APERTURE_EFFECT = {
 };
 
 const ASSET_URLS = {
-  "Modular 8K Digital": "/assets/cinema/modular_8k_digital.webp",
-  "Full-Frame Cine Digital": "/assets/cinema/full_frame_cine_digital.webp",
-  "Grand Format 70mm Film": "/assets/cinema/grand_format_70mm_film.webp",
-  "Studio Digital S35": "/assets/cinema/studio_digital_s35.webp",
-  "Classic 16mm Film": "/assets/cinema/classic_16mm_film.webp",
+  "Modular 8K Digital": "/assets/cARCKHÉ/modular_8k_digital.webp",
+  "Full-Frame Cine Digital": "/assets/cARCKHÉ/full_frame_cine_digital.webp",
+  "Grand Format 70mm Film": "/assets/cARCKHÉ/grand_format_70mm_film.webp",
+  "Studio Digital S35": "/assets/cARCKHÉ/studio_digital_s35.webp",
+  "Classic 16mm Film": "/assets/cARCKHÉ/classic_16mm_film.webp",
   "Premium Large Format Digital":
-    "/assets/cinema/premium_large_format_digital.webp",
-  "Creative Tilt Lens": "/assets/cinema/creative_tilt_lens.webp",
-  "Compact Anamorphic": "/assets/cinema/compact_anamorphic.webp",
-  "Extreme Macro": "/assets/cinema/extreme_macro.webp",
-  "70s Cinema Prime": "/assets/cinema/70s_cinema_prime.webp",
-  "Classic Anamorphic": "/assets/cinema/classic_anamorphic.webp",
-  "Premium Modern Prime": "/assets/cinema/premium_modern_prime.webp",
-  "Warm Cinema Prime": "/assets/cinema/warm_cinema_prime.webp",
-  "Swirl Bokeh Portrait": "/assets/cinema/swirl_bokeh_portrait.webp",
-  "Vintage Prime": "/assets/cinema/vintage_prime.webp",
-  "Halation Diffusion": "/assets/cinema/halation_diffusion.webp",
-  "Clinical Sharp Prime": "/assets/cinema/clinical_sharp_prime.webp",
-  "f/1.4": "/assets/cinema/f_1_4.webp",
-  "f/4": "/assets/cinema/f_4.webp",
-  "f/11": "/assets/cinema/f_11.webp",
+    "/assets/cARCKHÉ/premium_large_format_digital.webp",
+  "Creative Tilt Lens": "/assets/cARCKHÉ/creative_tilt_lens.webp",
+  "Compact Anamorphic": "/assets/cARCKHÉ/compact_anamorphic.webp",
+  "Extreme Macro": "/assets/cARCKHÉ/extreme_macro.webp",
+  "70s CARCKHÉ Prime": "/assets/cARCKHÉ/70s_cARCKHÉ_prime.webp",
+  "Classic Anamorphic": "/assets/cARCKHÉ/classic_anamorphic.webp",
+  "Premium Modern Prime": "/assets/cARCKHÉ/premium_modern_prime.webp",
+  "Warm CARCKHÉ Prime": "/assets/cARCKHÉ/warm_cARCKHÉ_prime.webp",
+  "Swirl Bokeh Portrait": "/assets/cARCKHÉ/swirl_bokeh_portrait.webp",
+  "Vintage Prime": "/assets/cARCKHÉ/vintage_prime.webp",
+  "Halation Diffusion": "/assets/cARCKHÉ/halation_diffusion.webp",
+  "Clinical Sharp Prime": "/assets/cARCKHÉ/clinical_sharp_prime.webp",
+  "f/1.4": "/assets/cARCKHÉ/f_1_4.webp",
+  "f/4": "/assets/cARCKHÉ/f_4.webp",
+  "f/11": "/assets/cARCKHÉ/f_11.webp",
 };
 
 const ASPECT_RATIOS = ["16:9", "21:9", "9:16", "1:1", "4:5"];
@@ -157,7 +157,7 @@ function buildNanoBananaPrompt(
     `using a ${lensDesc} at ${focalLength}mm ${perspective ? `(${perspective})` : ""}`,
     `aperture ${aperture}`,
     depthEffect,
-    "cinematic lighting",
+    "cARCKHÉtic lighting",
     "natural color science",
     "high dynamic range",
     qualityTags.join(", "),
@@ -451,7 +451,7 @@ function CameraControlsOverlay({
                 <path d="M14.5 4H9.5L8 6H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-3Z" />
                 <circle cx="12" cy="12.5" r="3.5" />
               </svg>
-              Cinema Studio
+              CARCKHÉ Studio
             </div>
             <h2
               id="camera-config-title"
@@ -463,7 +463,7 @@ function CameraControlsOverlay({
               id="camera-config-description"
               className="mt-1.5 max-w-2xl text-xs leading-relaxed text-white/45 md:text-sm"
             >
-              Build a consistent cinematic look by choosing the camera, lens,
+              Build a consistent cARCKHÉtic look by choosing the camera, lens,
               focal length, and depth of field.
             </p>
           </div>
@@ -526,7 +526,7 @@ function CameraControlsOverlay({
 
 // ─── Main Component ───────────────────────────────────────────────────────────
 
-export default function CinemaStudio({
+export default function CARCKHÉStudio({
   apiKey,
   onGenerationStart,
   onGenerationEnd,
@@ -534,7 +534,7 @@ export default function CinemaStudio({
   onGenerationError,
   historyItems,
 }) {
-  const LEGACY_PERSIST_KEY = "hg_cinema_studio_persistent";
+  const LEGACY_PERSIST_KEY = "hg_cARCKHÉ_studio_persistent";
   const PERSIST_KEY = scopedPersistKey(LEGACY_PERSIST_KEY, apiKey);
   useEffect(() => {
     migrateLegacyPersistKey(LEGACY_PERSIST_KEY, PERSIST_KEY);
@@ -613,7 +613,7 @@ export default function CinemaStudio({
         if (data.uploadedImage) setUploadedImage(data.uploadedImage);
       }
     } catch (err) {
-      console.warn("Failed to load CinemaStudio persistence:", err);
+      console.warn("Failed to load CARCKHÉStudio persistence:", err);
     }
   }, []);
 
@@ -630,7 +630,7 @@ export default function CinemaStudio({
         };
         localStorage.setItem(PERSIST_KEY, JSON.stringify(state));
       } catch (err) {
-        console.warn("Failed to save CinemaStudio persistence:", err);
+        console.warn("Failed to save CARCKHÉStudio persistence:", err);
       }
     }, 500); // 500ms debounce
     return () => clearTimeout(timer);
@@ -701,7 +701,7 @@ export default function CinemaStudio({
             url: res.url,
             model: "nano-banana-pro",
             prompt: basePrompt,
-            type: "cinema",
+            type: "cARCKHÉ",
           });
         }
       } else {
@@ -709,7 +709,7 @@ export default function CinemaStudio({
       }
     } catch (e) {
       console.error(e);
-      onGenerationError?.(e.message?.slice(0, 120) || "Cinema generation failed");
+      onGenerationError?.(e.message?.slice(0, 120) || "CARCKHÉ generation failed");
     } finally {
       setIsGenerating(false);
       onGenerationEnd?.();
@@ -742,7 +742,7 @@ export default function CinemaStudio({
       const blobUrl = URL.createObjectURL(blob);
       const a = document.createElement("a");
       a.href = blobUrl;
-      a.download = `cinema-shot-${Date.now()}.jpg`;
+      a.download = `cARCKHÉ-shot-${Date.now()}.jpg`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -883,7 +883,7 @@ export default function CinemaStudio({
                         const blobUrl = URL.createObjectURL(blob);
                         const a = document.createElement("a");
                         a.href = blobUrl;
-                        a.download = `cinema-shot-${entry.id || idx}.jpg`;
+                        a.download = `cARCKHÉ-shot-${entry.id || idx}.jpg`;
                         document.body.appendChild(a);
                         a.click();
                         document.body.removeChild(a);
@@ -940,7 +940,7 @@ export default function CinemaStudio({
                           const blobUrl = URL.createObjectURL(blob);
                           const anchor = document.createElement("a");
                           anchor.href = blobUrl;
-                          anchor.download = `cinema-shot-${entry.id || idx}.jpg`;
+                          anchor.download = `cARCKHÉ-shot-${entry.id || idx}.jpg`;
                           document.body.appendChild(anchor);
                           anchor.click();
                           document.body.removeChild(anchor);
@@ -981,7 +981,7 @@ export default function CinemaStudio({
                   <div className="flex items-center mt-1 flex-wrap gap-1">
                     <div className="flex items-center gap-2">
                       <span className="text-[10px] font-bold text-[#22d3ee] px-2 py-0.5 bg-[#22d3ee]/10 rounded border border-[#22d3ee]/20">
-                        Cinema Studio
+                        CARCKHÉ Studio
                       </span>
                       {entry.settings?.camera && (
                         <span className="text-[10px] text-white/40">{entry.settings.camera}</span>
@@ -1029,11 +1029,11 @@ export default function CinemaStudio({
             <h1 className="text-2xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-4 text-center px-4 flex flex-col items-center">
               <span className="text-white font-black uppercase text-xl sm:text-3xl tracking-wide mb-1 opacity-90">START CREATING WITH</span>
               <span className="text-[#22d3ee] font-black uppercase text-2xl sm:text-4xl sm:mt-1 tracking-tight">
-                CINEMA STUDIO
+                CARCKHÉ STUDIO
               </span>
             </h1>
             <p className="text-white/40 text-xs sm:text-sm font-medium tracking-wide text-center max-w-lg leading-relaxed px-4">
-              What would you shoot with infinite budget? Control cameras, lighting, lenses, and prompt high-end cinematic scenes.
+              What would you shoot with infinite budget? Control cameras, lighting, lenses, and prompt high-end cARCKHÉtic scenes.
             </p>
           </div>
         )}
@@ -1124,7 +1124,7 @@ export default function CinemaStudio({
               onChange={(e) =>
                 setSettings((prev) => ({ ...prev, prompt: e.target.value }))
               }
-              placeholder="Describe your cinema scene..."
+              placeholder="Describe your cARCKHÉ scene..."
             />
           </div>
 
