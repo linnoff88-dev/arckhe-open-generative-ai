@@ -1,5 +1,3 @@
-**Idiomas:** [Português](README.pt.md)
-
 [![arckhe-Open-Generative-AI — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-Open-Generative-AI/)
 
 # Open Generative AI — Unrestricted Open-Source Alternative to AI Video Platforms
