@@ -1,4 +1,4 @@
-[![arckhe-Open-Generative-AI — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-Open-Generative-AI/)
+[![arckhe-open-generative-ai — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-open-generative-ai/)
 
 # Open Generative AI — Unrestricted Open-Source Alternative to AI Video Platforms
 
@@ -80,12 +80,12 @@ One-click installers — no Node.js or terminal required.
 
 | Platform | Download |
 |---|---|
-| macOS Apple Silicon (M1/M2/M3/M4) | [Open Generative AI-1.0.9-arm64.dmg](https://github.com/Anil-matcha/arckhe-Open-Generative-AI/releases/download/v1.0.9/Open.Generative.AI-1.0.9-arm64.dmg) |
-| macOS Intel (x64) | [Open Generative AI-1.0.9.dmg](https://github.com/Anil-matcha/arckhe-Open-Generative-AI/releases/download/v1.0.9/Open.Generative.AI-1.0.9.dmg) |
-| Windows (x64) | [Open Generative AI Setup 1.0.9.exe](https://github.com/Anil-matcha/arckhe-Open-Generative-AI/releases/download/v1.0.9/Open.Generative.AI.Setup.1.0.9.exe) |
-| Linux (Ubuntu x64) | [v1.0.9 release](https://github.com/Anil-matcha/arckhe-Open-Generative-AI/releases/tag/v1.0.9) (`.AppImage` / `.deb`), or build locally with `npm run electron:build:linux`. |
+| macOS Apple Silicon (M1/M2/M3/M4) | [Open Generative AI-1.0.9-arm64.dmg](https://github.com/Anil-matcha/arckhe-open-generative-ai/releases/download/v1.0.9/Open.Generative.AI-1.0.9-arm64.dmg) |
+| macOS Intel (x64) | [Open Generative AI-1.0.9.dmg](https://github.com/Anil-matcha/arckhe-open-generative-ai/releases/download/v1.0.9/Open.Generative.AI-1.0.9.dmg) |
+| Windows (x64) | [Open Generative AI Setup 1.0.9.exe](https://github.com/Anil-matcha/arckhe-open-generative-ai/releases/download/v1.0.9/Open.Generative.AI.Setup.1.0.9.exe) |
+| Linux (Ubuntu x64) | [v1.0.9 release](https://github.com/Anil-matcha/arckhe-open-generative-ai/releases/tag/v1.0.9) (`.AppImage` / `.deb`), or build locally with `npm run electron:build:linux`. |
 
-All releases: [github.com/Anil-matcha/arckhe-Open-Generative-AI/releases](https://github.com/Anil-matcha/arckhe-Open-Generative-AI/releases)
+All releases: [github.com/Anil-matcha/arckhe-open-generative-ai/releases](https://github.com/Anil-matcha/arckhe-open-generative-ai/releases)
 
 ### macOS Installation Guide
 
@@ -510,7 +510,7 @@ npm run electron:build:linux
 npm run electron:build:all
 ```
 
-Installers are output to the `release/` folder. Pre-built binaries are also available on the [Releases page](https://github.com/Anil-matcha/arckhe-Open-Generative-AI/releases).
+Installers are output to the `release/` folder. Pre-built binaries are also available on the [Releases page](https://github.com/Anil-matcha/arckhe-open-generative-ai/releases).
 
 ## 🏗️ Architecture
 
