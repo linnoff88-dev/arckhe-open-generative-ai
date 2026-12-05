@@ -65,7 +65,7 @@ export function McpCliStudio() {
     cards.appendChild(featureCard({
         tag: 'Skills',
         title: 'Generative Media Skills',
-        body: 'Multimodal toolkit for Claude Code, Cursor, and Gemini CLI. CARCKHÉ Director, Nano-Banana, UI Designer, Logo Creator, Seedance 2, AI Clipping, and YouTube Shorts presets. Agent-native with JSON outputs and semantic exit codes.',
+        body: 'Multimodal toolkit for Claude Code, Cursor, and Gemini CLI. Cinema Director, Nano-Banana, UI Designer, Logo Creator, Seedance 2, AI Clipping, and YouTube Shorts presets. Agent-native with JSON outputs and semantic exit codes.',
         code: 'npx skills add SamurAIGPT/Generative-Media-Skills --all',
         link: 'https://github.com/SamurAIGPT/Generative-Media-Skills',
         linkLabel: 'View Generative-Media-Skills on GitHub',
@@ -105,7 +105,7 @@ export function McpCliStudio() {
                 <select id="modelSelector" class="w-full bg-black/40 border border-white/10 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-white/30">
                     <option value="image generate 'a retro-futuristic synthwave car' --model flux-dev">Flux Dev (Image)</option>
                     <option value="image generate 'oil painting of an astronaut' --model midjourney">Midjourney (Image)</option>
-                    <option value="video generate 'cARCKHÉtic drone shot of an ancient castle' --model kling-master">Kling Master (Video)</option>
+                    <option value="video generate 'cinematic drone shot of an ancient castle' --model kling-master">Kling Master (Video)</option>
                     <option value="video generate 'cyberpunk neon alleyway rain' --model luma-ray">Luma Ray (Video)</option>
                     <option value="audio create 'ambient electronic space synth for gaming'">Lyria 3 (Audio)</option>
                 </select>

@@ -435,7 +435,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A steampunk owl with mechanical wings, perched on a glowing gear, cARCKHÉtic lighting."
+            "A steampunk owl with mechanical wings, perched on a glowing gear, cinematic lighting."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -706,7 +706,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A retro 80s style poster with the words 'MUAPI APP' glowing in pink and blue neon lights, cyberpunk city skyline in the background, cARCKHÉtic design, highly detailed."
+            "A retro 80s style poster with the words 'MUAPI APP' glowing in pink and blue neon lights, cyberpunk city skyline in the background, cinematic design, highly detailed."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -773,7 +773,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A grand waterfall cascading down glowing crystal cliffs under a twilight sky, bioluminescent plants illuminating the scene, a lone explorer standing on a cliff edge with a futuristic lantern, cARCKHÉtic ultra-realism."
+            "A grand waterfall cascading down glowing crystal cliffs under a twilight sky, bioluminescent plants illuminating the scene, a lone explorer standing on a cliff edge with a futuristic lantern, cinematic ultra-realism."
           ],
           "description": "Text prompt describing the image, what you want the final edited image to look like.",
           "type": "string",
@@ -981,7 +981,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A vast ink-wash landscape where misty mountains rise into drifting clouds, rivers flowing like silver threads across valleys. In the distance, a solitary pavilion glows with warm lantern light, blending classical Chinese painting aesthetics with modern cARCKHÉtic realism."
+            "A vast ink-wash landscape where misty mountains rise into drifting clouds, rivers flowing like silver threads across valleys. In the distance, a solitary pavilion glows with warm lantern light, blending classical Chinese painting aesthetics with modern cinematic realism."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1055,7 +1055,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "Reimagine the forest cabin as a mystical fantasy retreat at twilight, glowing lanterns hanging from the trees, magical fireflies in the air, cARCKHÉtic atmosphere with enchanted vibes."
+            "Reimagine the forest cabin as a mystical fantasy retreat at twilight, glowing lanterns hanging from the trees, magical fireflies in the air, cinematic atmosphere with enchanted vibes."
           ],
           "description": "Text prompt describing the image (max 1500 characters).",
           "type": "string",
@@ -1110,7 +1110,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "Close-up shot of a midnight blue sports car on wet asphalt, city lights reflected in its paint, shallow depth of field, cARCKHÉtic realism."
+            "Close-up shot of a midnight blue sports car on wet asphalt, city lights reflected in its paint, shallow depth of field, cinematic realism."
           ],
           "description": "Text prompt describing the image. The length of the prompt must be between 2 and 3000 characters.",
           "type": "string",
@@ -1229,7 +1229,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A majestic waterfall cascading from towering cliffs into a misty valley, with glowing bioluminescent plants along the riverbanks, a lone explorer standing on a rock, cARCKHÉtic lighting and ultra-detailed scenery."
+            "A majestic waterfall cascading from towering cliffs into a misty valley, with glowing bioluminescent plants along the riverbanks, a lone explorer standing on a rock, cinematic lighting and ultra-detailed scenery."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1303,7 +1303,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A magical forest at twilight, giant bioluminescent mushrooms illuminating a misty path, a crystal-clear river winding through twisted trees, fireflies dancing, soft ambient glow, ancient stone ruins partially visible, cARCKHÉtic fantasy lighting, high-detail textures on foliage and moss, ethereal atmosphere, volumetric lighting rays piercing through branches."
+            "A magical forest at twilight, giant bioluminescent mushrooms illuminating a misty path, a crystal-clear river winding through twisted trees, fireflies dancing, soft ambient glow, ancient stone ruins partially visible, cinematic fantasy lighting, high-detail textures on foliage and moss, ethereal atmosphere, volumetric lighting rays piercing through branches."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1338,7 +1338,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A towering medieval castle perched on a cliff, waterfalls cascading around it, sunrise casting golden light on the stone walls, mist rising from the valley below, flying dragons circling above, realistic clouds and sky reflections, cARCKHÉtic wide-angle view, ultra-detailed textures on stone and water, epic fantasy atmosphere."
+            "A towering medieval castle perched on a cliff, waterfalls cascading around it, sunrise casting golden light on the stone walls, mist rising from the valley below, flying dragons circling above, realistic clouds and sky reflections, cinematic wide-angle view, ultra-detailed textures on stone and water, epic fantasy atmosphere."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1373,7 +1373,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "An astronaut stands in a strange, bioluminescent purple jungle on an alien planet. She slowly reaches out her hand as a graceful creature made of translucent energy curiously approaches, gently touching her glove's fingertip with its tendril. The reflection of the planet's two moons is visible on her helmet's visor. Sense of wonder, photorealistic, cARCKHÉtic."
+            "An astronaut stands in a strange, bioluminescent purple jungle on an alien planet. She slowly reaches out her hand as a graceful creature made of translucent energy curiously approaches, gently touching her glove's fingertip with its tendril. The reflection of the planet's two moons is visible on her helmet's visor. Sense of wonder, photorealistic, cinematic."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1406,7 +1406,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A futuristic samurai standing under glowing neon lights in a rainy cyberpunk alley, reflections on wet pavement, dramatic rim lighting, highly detailed armor, cARCKHÉtic atmosphere, ultra-realistic style."
+            "A futuristic samurai standing under glowing neon lights in a rainy cyberpunk alley, reflections on wet pavement, dramatic rim lighting, highly detailed armor, cinematic atmosphere, ultra-realistic style."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1485,7 +1485,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A towering arcology city at dusk built into a canyon, terraces lit with warm lanterns and bioluminescent gardens cascading down the rock face. Floating trams glide between terraces, mist curls from hidden waterfalls, and a faint green aurora shivers above the canyon rim. Deep orange sunset meets teal dusk, dramatic rim lighting, ultra-detailed architecture, cARCKHÉtic wide-angle composition, 8k, hyperreal textures."
+            "A towering arcology city at dusk built into a canyon, terraces lit with warm lanterns and bioluminescent gardens cascading down the rock face. Floating trams glide between terraces, mist curls from hidden waterfalls, and a faint green aurora shivers above the canyon rim. Deep orange sunset meets teal dusk, dramatic rim lighting, ultra-detailed architecture, cinematic wide-angle composition, 8k, hyperreal textures."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1577,7 +1577,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A giant mechanical butterfly made of chrome wings and glowing blue energy veins, hovering above a mirror-smooth lake during twilight. Each wing reflects the sky while emitting soft neon trails. The lake surface ripples lightly from the energy pulses. Mist rolls across the water, and distant mountains fade into a deep violet horizon. Ultra-realistic lighting, cARCKHÉtic composition, 8k render, high contrast, reflective metal textures."
+            "A giant mechanical butterfly made of chrome wings and glowing blue energy veins, hovering above a mirror-smooth lake during twilight. Each wing reflects the sky while emitting soft neon trails. The lake surface ripples lightly from the energy pulses. Mist rolls across the water, and distant mountains fade into a deep violet horizon. Ultra-realistic lighting, cinematic composition, 8k render, high contrast, reflective metal textures."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1614,7 +1614,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A monumental crystalline arch towering above an endless desert of shifting silver sand, glowing with internal prisms that refract rainbow beams across the dunes. Beneath the arch floats a slowly rotating orb of condensed starlight, casting long ethereal shadows. In the distance, colossal sand whales breach from metallic dunes, their bodies shimmering with mirrored scales. Overhead, a fractured moon illuminates the scene with cold blue radiance. Ultra-detailed fantasy–sci-fi fusion, cARCKHÉtic wide-angle view, volumetric light rays, 8k clarity, high contrast, dreamlike atmosphere."
+            "A monumental crystalline arch towering above an endless desert of shifting silver sand, glowing with internal prisms that refract rainbow beams across the dunes. Beneath the arch floats a slowly rotating orb of condensed starlight, casting long ethereal shadows. In the distance, colossal sand whales breach from metallic dunes, their bodies shimmering with mirrored scales. Overhead, a fractured moon illuminates the scene with cold blue radiance. Ultra-detailed fantasy–sci-fi fusion, cinematic wide-angle view, volumetric light rays, 8k clarity, high contrast, dreamlike atmosphere."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1658,7 +1658,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A colossal throne forged from intertwining meteor-iron branches, floating above a storm-torn ocean. Each branch pulses with glowing red runes, casting fiery reflections across the churning waves below. Above the throne hovers a massive eclipsed sun, its corona exploding into swirling arcs of molten light. Lightning erupts from the clouds and climbs the metal branches like living serpents. A lone hooded figure stands at the edge of the water, cloak whipping in the wind, illuminated only by the molten eclipse. Ultra-cARCKHÉtic composition, hyper-detailed textures, 8k resolution, dramatic contrast, dark epic fantasy atmosphere."
+            "A colossal throne forged from intertwining meteor-iron branches, floating above a storm-torn ocean. Each branch pulses with glowing red runes, casting fiery reflections across the churning waves below. Above the throne hovers a massive eclipsed sun, its corona exploding into swirling arcs of molten light. Lightning erupts from the clouds and climbs the metal branches like living serpents. A lone hooded figure stands at the edge of the water, cloak whipping in the wind, illuminated only by the molten eclipse. Ultra-cinematic composition, hyper-detailed textures, 8k resolution, dramatic contrast, dark epic fantasy atmosphere."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1702,7 +1702,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A colossal floating serpent made of shimmering stardust coils around a broken moon suspended in deep space. Each scale glows with shifting nebula colors, sending ripples of light across the void. Meteor fragments drift slowly around the creature, leaving trails of violet plasma. Beneath the serpent, a crystalline ring structure orbits the shattered moon, reflecting cosmic beams in intricate patterns. The background is a star field swirling into a spiral galaxy, with vibrant energy storms crackling along the horizon. Ultra-cARCKHÉtic cosmic fantasy, high contrast, 8k detail, volumetric glow, deep space atmosphere."
+            "A colossal floating serpent made of shimmering stardust coils around a broken moon suspended in deep space. Each scale glows with shifting nebula colors, sending ripples of light across the void. Meteor fragments drift slowly around the creature, leaving trails of violet plasma. Beneath the serpent, a crystalline ring structure orbits the shattered moon, reflecting cosmic beams in intricate patterns. The background is a star field swirling into a spiral galaxy, with vibrant energy storms crackling along the horizon. Ultra-cinematic cosmic fantasy, high contrast, 8k detail, volumetric glow, deep space atmosphere."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1748,7 +1748,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A massive floating temple forged from translucent sapphire glass hovers above a storm-lit ocean. Crystalline towers refract lightning into rainbow shards that scatter across the waves below. Gigantic chains made of glowing runes suspend the temple in the air as swirling storm clouds coil around it. Beneath the structure, a vortex of shimmering water spirals upward, feeding energy into the floating palace. Distant thunder illuminates the scene with cold blue flashes, casting dramatic shadows across the ocean surface. Ultra-cARCKHÉtic fantasy–sci-fi fusion, hyper-detailed textures, volumetric lighting, 8k clarity."
+            "A massive floating temple forged from translucent sapphire glass hovers above a storm-lit ocean. Crystalline towers refract lightning into rainbow shards that scatter across the waves below. Gigantic chains made of glowing runes suspend the temple in the air as swirling storm clouds coil around it. Beneath the structure, a vortex of shimmering water spirals upward, feeding energy into the floating palace. Distant thunder illuminates the scene with cold blue flashes, casting dramatic shadows across the ocean surface. Ultra-cinematic fantasy–sci-fi fusion, hyper-detailed textures, volumetric lighting, 8k clarity."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1793,7 +1793,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A colossal hourglass floating in a silent cosmic void, its upper chamber filled with swirling golden sand that transforms into glowing constellations as it falls. The lower chamber contains a miniature ocean suspended in zero gravity, with waves frozen mid-motion and bioluminescent creatures glowing beneath the surface. Cracks in the glass emit thin beams of white light that bend and refract through drifting stardust. In the background, fragmented planets orbit slowly, partially illuminated by a distant supernova. Ultra-cARCKHÉtic surreal concept, dramatic contrast between warm gold and deep blue, hyper-detailed textures, volumetric light rays, 8k clarity, dreamlike atmosphere."
+            "A colossal hourglass floating in a silent cosmic void, its upper chamber filled with swirling golden sand that transforms into glowing constellations as it falls. The lower chamber contains a miniature ocean suspended in zero gravity, with waves frozen mid-motion and bioluminescent creatures glowing beneath the surface. Cracks in the glass emit thin beams of white light that bend and refract through drifting stardust. In the background, fragmented planets orbit slowly, partially illuminated by a distant supernova. Ultra-cinematic surreal concept, dramatic contrast between warm gold and deep blue, hyper-detailed textures, volumetric light rays, 8k clarity, dreamlike atmosphere."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1836,7 +1836,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A photorealistic product photo of a luxury watch resting on a slab of black marble, dramatic cARCKHÉtic lighting with a soft rim glow, ultra-detailed metallic textures, shallow depth of field, studio quality."
+            "A photorealistic product photo of a luxury watch resting on a slab of black marble, dramatic cinematic lighting with a soft rim glow, ultra-detailed metallic textures, shallow depth of field, studio quality."
           ],
           "description": "Text prompt describing the image. Up to 20,000 characters supported.",
           "type": "string",
@@ -1880,7 +1880,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A colossal floating bridge forged from glowing white stone spans a vast abyss filled with swirling clouds of light. Along the bridge, towering statues carved from ancient marble stand in silent formation, their eyes emitting faint golden beams that illuminate engraved runes beneath their feet. Below the bridge, fragments of ruined cities drift slowly through the mist, catching reflections from the glowing stone above. Overhead, a twilight sky fades from deep blue to soft amber, with distant stars beginning to appear. CARCKHÉtic fantasy environment, high contrast lighting, volumetric fog, ultra-detailed textures, epic scale."
+            "A colossal floating bridge forged from glowing white stone spans a vast abyss filled with swirling clouds of light. Along the bridge, towering statues carved from ancient marble stand in silent formation, their eyes emitting faint golden beams that illuminate engraved runes beneath their feet. Below the bridge, fragments of ruined cities drift slowly through the mist, catching reflections from the glowing stone above. Overhead, a twilight sky fades from deep blue to soft amber, with distant stars beginning to appear. Cinematic fantasy environment, high contrast lighting, volumetric fog, ultra-detailed textures, epic scale."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
@@ -1917,7 +1917,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A colossal biomechanical whale swimming slowly through a vast sky made of soft clouds and fractured light. Its translucent body reveals glowing internal organs shaped like rotating gears and flowing energy veins. Below it, a sprawling patchwork of farmland and rivers curves with the planet’s surface, catching reflections from the whale’s luminous glow. Long fabric banners trail from the whale’s fins, fluttering gently in the wind like ceremonial streamers. The camera angle is wide and aerial, emphasizing scale and serenity. Soft sunrise colors, cARCKHÉtic depth, ultra-detailed surreal sci-fi atmosphere."
+            "A colossal biomechanical whale swimming slowly through a vast sky made of soft clouds and fractured light. Its translucent body reveals glowing internal organs shaped like rotating gears and flowing energy veins. Below it, a sprawling patchwork of farmland and rivers curves with the planet’s surface, catching reflections from the whale’s luminous glow. Long fabric banners trail from the whale’s fins, fluttering gently in the wind like ceremonial streamers. The camera angle is wide and aerial, emphasizing scale and serenity. Soft sunrise colors, cinematic depth, ultra-detailed surreal sci-fi atmosphere."
           ],
           "description": "Text prompt describing the image, what you want the final edited image to look like.",
           "type": "string",
@@ -2020,7 +2020,7 @@
       "inputs": {
         "prompt": {
           "examples": [
-            "A cozy late-night diner interior with warm yellow lighting, rain tapping against large glass windows, and a lone barista cleaning the counter. A slice of pie sits under a glass dome, steam rises from a fresh cup of coffee, and neon signs outside softly glow and reflect across the wet street. CARCKHÉtic realism, shallow depth of field, calm mood, high detail, modern photography style."
+            "A cozy late-night diner interior with warm yellow lighting, rain tapping against large glass windows, and a lone barista cleaning the counter. A slice of pie sits under a glass dome, steam rises from a fresh cup of coffee, and neon signs outside softly glow and reflect across the wet street. Cinematic realism, shallow depth of field, calm mood, high detail, modern photography style."
           ],
           "description": "Text prompt describing the image.",
           "type": "string",
